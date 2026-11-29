@@ -15,6 +15,8 @@ extends CanvasLayer
 
 @onready var visitor_inspection: Control = $visitor_inspection
 @onready var time_label: Label = $time
+@onready var day_end: Label = $day_end
+@onready var day_start: Label = $day_start
 
 @export var rotation_speed: float = 0.002
 var dragging: bool = false
@@ -40,6 +42,8 @@ func _ready() -> void:
 	EventManager.dialogue.connect(type_dialogue)
 	
 	EventManager.dialogue_finished.connect(_dialogue_finished)
+	EventManager.to_end_day.connect(to_end_day)
+	EventManager.start_day.connect(start_day)
 	
 	clear_dialogue()
 
@@ -148,7 +152,6 @@ func set_questions() -> void:
 func ask_question(index: int) -> void:
 	if index >= questions.size(): return
 	EventManager.ask_question.emit(index)
-	
 	questions_container.hide()
 
 func dialogue_panel_clicked(event: InputEvent) -> void:
@@ -164,3 +167,9 @@ func open_visitor_inspection() -> void:
 func hide_visitor_inspection() -> void:
 	visitor_inspection.hide()
 	EventManager.inspect_visitor.emit()
+
+func to_end_day() -> void:
+	day_end.show()
+
+func start_day() -> void:
+	day_start.hide()

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://sy03dxb04lja"]
+
+[ext_resource type="Script" uid="uid://dne60fecxdfcj" path="res://src/scripts/components/interactable_component.gd" id="1_wnrfo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1y3c6"]
+size = Vector3(0.7017822, 0.3782959, 0.3347473)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2yfux"]
+size = Vector3(0.70274353, 0.37590027, 0.3380432)
+
+[node name="radio" type="Area3D" unique_id=1792098148]
+script = ExtResource("1_wnrfo")
+metadata/_custom_type_script = "uid://dne60fecxdfcj"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=503284191]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00030517578, 0.19415283, -0.0017384738)
+shape = SubResource("BoxShape3D_1y3c6")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=726272421]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19437517, 0)
+mesh = SubResource("BoxMesh_2yfux")

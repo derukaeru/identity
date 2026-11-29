@@ -1,7 +1,8 @@
 class_name Player extends CharacterBody3D
 
-@onready var camera: Camera3D = $Camera3D
-@onready var raycast: RayCast3D = $Camera3D/RayCast3D
+@onready var camera_anchor: Node3D = $CameraAnchor
+@onready var camera: Camera3D = $CameraAnchor/Camera3D
+@onready var raycast: RayCast3D = $CameraAnchor/Camera3D/RayCast3D
 @onready var ui: CanvasLayer = $ui
 
 var camera_tween: Tween
@@ -129,14 +130,17 @@ func toggle_inspection(marker: Marker3D = null) -> void:
 		target_transform = inspection_position.global_transform
 		can_look = false
 		stop_movement()
+		ui.visitor_inspection.show()
+		Util.mouse_visible()
 	else:
-		target_transform = default_cam_transform
+		target_transform = camera_anchor.global_transform
 		can_look = true
 		continue_movement()
+		ui.visitor_inspection.hide()
+		Util.mouse_captured()
 	
 	camera_tween = create_tween()
 	camera_tween.set_trans(Tween.TRANS_SINE)
 	camera_tween.set_ease(Tween.EASE_IN_OUT)
 	camera_tween.tween_property(camera, "global_transform", target_transform, 0.4)
 	
-	Util.mouse_visible()

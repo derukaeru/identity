@@ -14,6 +14,8 @@ extends Node3D
 
 @onready var inspection_marker: Marker3D = $objects/inspection_location
 
+var can_end_day: bool = false
+
 func _ready() -> void:
 	EventManager.move_visitor.connect(move_visitor)
 	EventManager.add_item.connect(add_item)
@@ -21,7 +23,7 @@ func _ready() -> void:
 	EventManager.visitor_left.connect(visitor_left)
 	EventManager.visitor_entered.connect(visitor_entered)
 	
-	spawn_visitor()
+	can_end_day = false
 
 func _process(delta: float) -> void:
 	if GameManager.day_running:
@@ -65,9 +67,26 @@ func _on_lever_interacted() -> void:
 	EventManager.inspect_visitor.emit(inspection_marker)
 
 func visitor_left() -> void:
-	if not GameManager.day_running: return
+	if not GameManager.day_running: 
+		EventManager.to_end_day.emit()
+		can_end_day = true
+		return
 	spawn_visitor()
 
 func visitor_entered() -> void:
-	if not GameManager.day_running: return
+	if not GameManager.day_running: 
+		EventManager.to_end_day.emit()
+		can_end_day = true
+		return
+	spawn_visitor()
+
+func _on_door_interacted() -> void:
+	if not can_end_day: return
+
+func _on_radio_interacted() -> void:
+	if GameManager.day_running: return
+	
+	GameManager.day_running = true
+	EventManager.start_day.emit()
+	
 	spawn_visitor()

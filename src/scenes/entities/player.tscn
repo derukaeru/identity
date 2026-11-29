@@ -13,16 +13,18 @@ script = ExtResource("1_oidqf")
 
 [node name="ui" parent="." unique_id=968265862 instance=ExtResource("2_rds41")]
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=2003043057]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1386156, 0)
+[node name="CameraAnchor" type="Node3D" parent="." unique_id=294922519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1359668, 0)
 
-[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=1298060264]
+[node name="Camera3D" type="Camera3D" parent="CameraAnchor" unique_id=2003043057]
+
+[node name="RayCast3D" type="RayCast3D" parent="CameraAnchor/Camera3D" unique_id=1298060264]
 target_position = Vector3(0, 0, -3.4)
 collide_with_areas = true
-collide_with_bodies = false
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=877058846]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0721099, 0)
+visible = false
 mesh = SubResource("CapsuleMesh_2yfux")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=173642952]

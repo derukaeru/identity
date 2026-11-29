@@ -35,14 +35,11 @@ func _process(delta: float) -> void:
 			progress += speed * delta
 			
 			if has_arrived():
-				print("arrived")
-				
 				if approved:
-					print("approved")
 					EventManager.visitor_entered.emit()
 				else:
-					print("left")
 					EventManager.visitor_left.emit()
+				
 				queue_free()
 		STATES.ENTERING:
 			progress += speed * delta

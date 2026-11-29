@@ -4,10 +4,18 @@
 [ext_resource type="Texture2D" uid="uid://d2u32cqkhq7qi" path="res://src/assets/sprites/textures/snow 1.png" id="2_vqcny"]
 [ext_resource type="Texture2D" uid="uid://bxty1g2p6e5yk" path="res://src/assets/sprites/textures/planks.png" id="3_61erh"]
 [ext_resource type="Texture2D" uid="uid://dfn1vautd7llp" path="res://src/assets/sprites/textures/stone 1.png" id="3_vwel7"]
-[ext_resource type="PackedScene" uid="uid://c3exg7k1p6mx4" path="res://src/scenes/objects/door.tscn" id="5_2jtgy"]
 [ext_resource type="Texture2D" uid="uid://cddk48f5f2d11" path="res://src/assets/sprites/textures/grass2.png" id="6_5x8ml"]
 [ext_resource type="Script" uid="uid://dne60fecxdfcj" path="res://src/scripts/components/interactable_component.gd" id="7_87sxx"]
 [ext_resource type="PackedScene" uid="uid://c17j3ukm1f6rj" path="res://src/scenes/objects/lever.tscn" id="8_1y3c6"]
+[ext_resource type="PackedScene" uid="uid://sy03dxb04lja" path="res://src/scenes/objects/radio.tscn" id="8_gaait"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_87sxx"]
+albedo_texture = ExtResource("6_5x8ml")
+uv1_scale = Vector3(3.54, 3.54, 3.54)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_nmiht"]
+material = SubResource("StandardMaterial3D_87sxx")
+size = Vector2(40, 32)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_61erh"]
 albedo_texture = ExtResource("2_vqcny")
@@ -110,14 +118,6 @@ emission = Color(1, 1, 1, 1)
 [sub_resource type="BoxMesh" id="BoxMesh_2yfux"]
 material = SubResource("StandardMaterial3D_t4a08")
 size = Vector3(1.6742798, 0.4, 0.4)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_87sxx"]
-albedo_texture = ExtResource("6_5x8ml")
-uv1_scale = Vector3(3.54, 3.54, 3.54)
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_nmiht"]
-material = SubResource("StandardMaterial3D_87sxx")
-size = Vector2(40, 32)
 
 [sub_resource type="Curve3D" id="Curve3D_87sxx"]
 _data = {
@@ -240,8 +240,18 @@ _data = {
 &"click": SubResource("Animation_gaait")
 }
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_t4a08"]
+size = Vector3(1.8583984, 3.7071533, 0.39404297)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1i64p"]
+size = Vector3(1.8679199, 3.2073364, 0.0859375)
+
 [node name="inspection_booth" type="Node3D" unique_id=307662637]
 script = ExtResource("1_vn5op")
+
+[node name="grass" type="MeshInstance3D" parent="." unique_id=919688446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.818012, 0, -12.778789)
+mesh = SubResource("PlaneMesh_nmiht")
 
 [node name="floor" type="MeshInstance3D" parent="." unique_id=1668298020]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1513991, 0.006055832, -2.599378)
@@ -334,22 +344,14 @@ mesh = SubResource("PlaneMesh_vqcny")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4866076, 2.1300116, -5.0258503)
 mesh = SubResource("BoxMesh_fyw40")
 
-[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=1936480614]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 2.8307047, 4.793444, -2.6087983)
-spot_range = 12.97767
-spot_angle = 80.51251
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=687781895]
+[node name="light" type="MeshInstance3D" parent="." unique_id=687781895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7983742, 4.9650903, -2.6087983)
 mesh = SubResource("BoxMesh_2yfux")
 
-[node name="door" parent="." unique_id=500602545 instance=ExtResource("5_2jtgy")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.04586792, 0, 1.1157985)
-move_to = "house"
-
-[node name="grass" type="MeshInstance3D" parent="." unique_id=919688446]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.818012, 0, -12.778789)
-mesh = SubResource("PlaneMesh_nmiht")
+[node name="SpotLight3D" type="SpotLight3D" parent="light" unique_id=1936480614]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.032330513, -0.17164612, 0)
+spot_range = 12.97767
+spot_angle = 80.51251
 
 [node name="enter_path" type="Path3D" parent="." unique_id=2136559019]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7792437, 0, -7.6510587)
@@ -404,9 +406,27 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.509021, 2.2688494, -5.94442
 [node name="inspection_location" type="Marker3D" parent="objects" unique_id=301145959]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9436998, 2.2591372, -5.2549815)
 
+[node name="door" type="Area3D" parent="objects" unique_id=709191815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.4937731)
+script = ExtResource("7_87sxx")
+metadata/_custom_type_script = "uid://dne60fecxdfcj"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="objects/door" unique_id=1567316553]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42919922, 1.3535767, -0.30297852)
+shape = SubResource("BoxShape3D_t4a08")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="objects/door" unique_id=1026712880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.43395996, 1.6048335, -0.45703125)
+mesh = SubResource("BoxMesh_1i64p")
+
+[node name="radio" parent="objects" unique_id=1792098148 instance=ExtResource("8_gaait")]
+transform = Transform3D(0.7704379, 0, -0.6375151, 0, 1, 0, 0.6375151, 0, 0.7704379, 6.664296, 1.2467563, -5.217276)
+
 [node name="items" type="Node3D" parent="." unique_id=1048745679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2847733, -5.524642)
 
 [connection signal="interacted" from="objects/deny" to="." method="_on_deny_interacted"]
 [connection signal="interacted" from="objects/approve" to="." method="_on_approve_interacted"]
 [connection signal="interacted" from="objects/lever" to="." method="_on_lever_interacted"]
+[connection signal="interacted" from="objects/door" to="." method="_on_door_interacted"]
+[connection signal="interacted" from="objects/radio" to="." method="_on_radio_interacted"]

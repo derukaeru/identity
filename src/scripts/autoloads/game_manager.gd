@@ -3,10 +3,11 @@ extends Node
 var game_running: bool = true
 var current_map: String = "inspection_booth"
 
-var day_running: bool = true
+var current_day: int = 1
+var day_running: bool = false
 var has_visitor: bool = false
 
-var max_time: float = 1600.0 # seconds
+var max_time: float = 240.0 # seconds
 var time: float = 0.0
 
 func _ready() -> void:
