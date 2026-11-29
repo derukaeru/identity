@@ -12,4 +12,6 @@ var UID: Dictionary = {
 	
 	"visitor": "uid://cbohr47pmqp04",
 	"id": "uid://b48tkcuhiqvuf",
+	
+	"end_day_screen": "uid://bs33meowgk723",
 }

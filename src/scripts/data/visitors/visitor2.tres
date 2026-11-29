@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="VisitorData" format=3 uid="uid://b57500o61ma8d"]
+
+[ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_2rsi2"]
+[ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_ewp36"]
+
+[resource]
+script = ExtResource("1_2rsi2")
+metadata/_custom_type_script = "uid://crgeu2p3bitis"

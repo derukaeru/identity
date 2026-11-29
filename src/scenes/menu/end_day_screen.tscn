@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://bs33meowgk723"]
+
+[ext_resource type="Script" uid="uid://b5ews087r4dpx" path="res://src/scenes/menu/end_day_screen.gd" id="1_vimxp"]
+[ext_resource type="Shader" uid="uid://d0rjqt1goxskn" path="res://src/assets/shaders/fear.gdshader" id="2_q6gm6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_3gtv7"]
+shader = ExtResource("2_q6gm6")
+shader_parameter/aberration_strength = 0.4450000211375
+shader_parameter/blur_strength = 2.0
+shader_parameter/noise_strength = 0.00400000019
+shader_parameter/vignette_strength = 0.78
+shader_parameter/scanline_strength = 0.016
+shader_parameter/distortion_strength = 0.1
+shader_parameter/ghost_strength = 0.0
+shader_parameter/flicker_strength = 0.005
+
+[node name="end_day_screen" type="Control" unique_id=104135127]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vimxp")
+
+[node name="background" type="ColorRect" parent="." unique_id=713532950]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.021434637, 0.021434635, 0.021434633, 1)
+
+[node name="next_day" type="Button" parent="." unique_id=976473108]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -134.0
+offset_top = -190.0
+offset_right = 135.0
+offset_bottom = -99.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 32
+text = "next day"
+
+[node name="shader" type="ColorRect" parent="." unique_id=336473797]
+material = SubResource("ShaderMaterial_3gtv7")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[connection signal="pressed" from="next_day" to="." method="_on_next_day_pressed"]

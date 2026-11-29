@@ -31,6 +31,7 @@ enum Blood_Types {
 @export var sex: Sex = Sex.MALE
 @export var age: int = 20
 
+@export var dialogue: Array[String] = ["Hello."]
 @export var answers: Array[String] = ["", "", ""]
 @export var infected: bool = false
 

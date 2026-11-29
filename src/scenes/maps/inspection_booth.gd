@@ -13,8 +13,12 @@ extends Node3D
 @onready var approve_button_animation: AnimationPlayer = $objects/approve/ApproveButtonAnimation
 
 @onready var inspection_marker: Marker3D = $objects/inspection_location
-
 var can_end_day: bool = false
+
+var visitor_data_list: Array[VisitorData] = [
+	preload("res://src/scripts/data/visitors/visitor1.tres"),
+	preload("res://src/scripts/data/visitors/visitor2.tres"),
+]
 
 func _ready() -> void:
 	EventManager.move_visitor.connect(move_visitor)
@@ -49,7 +53,14 @@ func move_visitor(visitor: Visitor) -> void:
 			visitor.progress_ratio = 0.0
 
 func spawn_visitor() -> void:
+	if visitor_data_list.is_empty(): return
+	
 	var visitor: Visitor = load(Registry.UID["visitor"]).instantiate()
+	
+	var index: int = randi_range(0, visitor_data_list.size() - 1)
+	var random_data: VisitorData = visitor_data_list.pop_at(index)
+	
+	visitor.data = random_data
 	idle_path.add_child(visitor)
 
 func add_item(item: Item) -> void:
@@ -82,6 +93,7 @@ func visitor_entered() -> void:
 
 func _on_door_interacted() -> void:
 	if not can_end_day: return
+	SceneChanger.change_scene("end_day_screen")
 
 func _on_radio_interacted() -> void:
 	if GameManager.day_running: return

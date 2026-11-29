@@ -22,4 +22,18 @@ shape = SubResource("BoxShape3D_2yfux")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 mesh = SubResource("BoxMesh_2yfux")
 
+[node name="first_name" type="Label3D" parent="." unique_id=1434049236]
+transform = Transform3D(-0.05, 4.371139e-09, 1.9106854e-16, 0, -2.1855695e-09, 0.05, 4.371139e-09, 0.05, 2.1855695e-09, 0.17284435, 0.011405379, 0.11836773)
+modulate = Color(0, 0, 0, 1)
+text = "John"
+font_size = 400
+outline_size = 2
+
+[node name="last_name" type="Label3D" parent="." unique_id=1466369152]
+transform = Transform3D(-0.05, 4.371139e-09, 1.9106854e-16, 0, -2.1855695e-09, 0.05, 4.371139e-09, 0.05, 2.1855695e-09, 0.19208181, 0.011405379, 0.030539855)
+modulate = Color(0, 0, 0, 1)
+text = "Doe"
+font_size = 400
+outline_size = 2
+
 [connection signal="interacted" from="." to="." method="_on_interacted"]

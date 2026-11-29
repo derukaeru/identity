@@ -164,7 +164,7 @@ func dialogue_panel_clicked(event: InputEvent) -> void:
 func open_visitor_inspection() -> void:
 	visitor_inspection.show()
 
-func hide_visitor_inspection() -> void:
+func hide_visitor_inspection() -> void:  
 	visitor_inspection.hide()
 	EventManager.inspect_visitor.emit()
 

@@ -10,7 +10,7 @@ enum STATES {
 @export var state: STATES = STATES.IDLE
 @export var personality: VisitorData.Personalities = VisitorData.Personalities.NEUTRAL
 
-@export var data: VisitorData
+@export var data: VisitorData = VisitorData.new()
 @export var answers: Array[String] = []
 
 var gave_id: bool = false
@@ -22,9 +22,6 @@ func _ready() -> void:
 	EventManager.approve_visitor.connect(approved)
 	EventManager.deny_visitor.connect(denied)
 	EventManager.ask_question.connect(asked_question)
-	
-	if data:
-		answers = data.answers
 
 func _process(delta: float) -> void:
 	match state:
@@ -49,9 +46,6 @@ func _process(delta: float) -> void:
 				EventManager.visitor_waiting.emit()
 				EventManager.move_visitor.emit(self)
 		STATES.WAITING:
-			if gave_id: return
-			
-			gave_id = true
 			give_id()
 
 func approved() -> void:
@@ -74,11 +68,15 @@ func has_arrived() -> bool:
 	return false
 
 func give_id() -> void:
-	var id: Item = load(Registry.UID["id"]).instantiate()
-	EventManager.add_item.emit(id)
+	if gave_id: return
 	gave_id = true
+	
+	var id: Item = load(Registry.UID["id"]).instantiate()
+	id.visitor = self
+	
+	EventManager.add_item.emit(id)
 
 func asked_question(index: int) -> void:
-	if index >= answers.size(): 
+	if index >= data.answers.size(): 
 		EventManager.dialogue.emit("...")
-	else: EventManager.dialogue.emit(answers[index])
+	else: EventManager.dialogue.emit(data.answers[index])
