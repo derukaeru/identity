@@ -131,14 +131,14 @@ func open_inspection(item: Item = null) -> void:
 	inspection_ui.show()
 	Util.mouse_visible()
 	
-	object_pivot.rotation = Vector3.ZERO
+	object_pivot.rotation_degrees = item.inspect_rotation
 	object_pivot.scale = Vector3.ONE
 	
 	for c in object_pivot.get_children():
 		object_pivot.remove_child(c)
 		
 	object_pivot.add_child(item.duplicate())
-	object_pivot.scale = object_pivot.scale * item.item_scale
+	object_pivot.scale = object_pivot.scale * item.inspect_scale
 
 func _on_exit_pressed() -> void:
 	inspection_ui.hide()

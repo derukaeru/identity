@@ -72,7 +72,7 @@ func give_id() -> void:
 	gave_id = true
 	
 	var id: Item = load(Registry.UID["id"]).instantiate()
-	id.visitor = self
+	id.data = data
 	
 	EventManager.add_item.emit(id)
 

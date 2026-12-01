@@ -1,6 +1,19 @@
 class_name ID extends Item
 
-@onready var visitor: Visitor
+@onready var data: VisitorData
+
+@onready var first_name_label: Label3D = $first_name
+@onready var last_name_label: Label3D = $last_name
+@onready var sex_label: Label3D = $sex
+@onready var place_of_origin_label: Label3D = $place_of_origin
+@onready var date_of_birth_label: Label3D = $date_of_birth
 
 func _ready() -> void:
-	pass
+	if not data: return
+	
+	first_name_label.text = data.first_name
+	last_name_label.text = data.last_name
+	
+	sex_label.text = "Sex: " + VisitorData.Sex.find_key(data.sex)
+	place_of_origin_label.text = "ISS: " + VisitorData.Places_Of_Origin.find_key(data.place_of_origin)
+	date_of_birth_label.text = "DOB: " + str(data.month) + "/" + str(data.day) + "/" + str(data.year)

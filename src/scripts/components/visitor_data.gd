@@ -15,7 +15,15 @@ enum Personalities {
 }
 
 enum Places_Of_Origin {
-	Kantric
+	Kantric,
+	Malaise,
+	Termina,
+	Saint_Oran,
+	Broken_Metro,
+	Gated_Mesa,
+	Eastmoor,
+	Velen,
+	Mudridge,
 }
 
 enum Blood_Types {
@@ -29,12 +37,18 @@ enum Blood_Types {
 @export var last_name: String = "Doe"
 
 @export var sex: Sex = Sex.MALE
-@export var age: int = 20
 
-@export var dialogue: Array[String] = ["Hello."]
-@export var answers: Array[String] = ["", "", ""]
-@export var infected: bool = false
 
-@export var symptoms: Array[SymptomData]
 @export var blood_type: Blood_Types
 @export var place_of_origin: Places_Of_Origin
+
+@export_category("Infection Data")
+@export var infected: bool = false
+@export var dialogue: Array[String] = ["Hello."]
+@export var answers: Array[String] = ["", "", ""]
+@export var symptoms: Array[SymptomData]
+
+@export_category("Date of Birth")
+@export_range(1985, 2000) var year: int = 1985
+@export_range(1, 12) var month: int = 5
+@export_range(1, 31) var day: int = 31
