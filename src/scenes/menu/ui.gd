@@ -19,6 +19,7 @@ extends CanvasLayer
 @onready var day_start: Label = $day_start
 
 @onready var crosshair: ColorRect = $crosshair
+@onready var parts_container: Control = $visitor_inspection/parts
 
 @export var rotation_speed: float = 0.002
 var dragging: bool = false
@@ -189,5 +190,30 @@ func hide_crosshair() -> void:
 func show_crosshair() -> void:
 	crosshair.show()
 
-func inspect_part(part_index: int) -> void:
+func set_parts() -> void:
 	pass
+
+func inspect_part(part_index: int) -> void:
+	for child in parts_container.get_children():
+		child.queue_free()
+	
+	parts_container.show()
+	match part_index:
+		0:
+			pass
+		1: 
+			pass
+		2: 
+			pass
+		3:
+			pass
+		4: 
+			pass
+		5: 
+			pass
+
+func _on_parts_gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT and event.is_pressed():
+			parts_container.hide()
+			

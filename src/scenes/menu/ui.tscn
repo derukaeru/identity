@@ -322,9 +322,12 @@ theme_override_styles/disabled = SubResource("StyleBoxFlat_1pr1v")
 theme_override_styles/focus = SubResource("StyleBoxFlat_1pr1v")
 
 [node name="parts" type="Control" parent="visitor_inspection" unique_id=1669133876]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="inspection" type="Control" parent="." unique_id=728602355]
 visible = false
@@ -448,4 +451,5 @@ mouse_filter = 2
 [connection signal="pressed" from="visitor_inspection/arm2" to="." method="inspect_part" binds= [3]]
 [connection signal="pressed" from="visitor_inspection/chest" to="." method="inspect_part" binds= [4]]
 [connection signal="pressed" from="visitor_inspection/stomach" to="." method="inspect_part" binds= [5]]
+[connection signal="gui_input" from="visitor_inspection/parts" to="." method="_on_parts_gui_input"]
 [connection signal="pressed" from="inspection/exit" to="." method="_on_exit_pressed"]
