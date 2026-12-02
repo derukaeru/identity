@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="SymptomData" format=3 uid="uid://bejwqik21kqbk"]
+
+[ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="1_vpi1n"]
+
+[resource]
+script = ExtResource("1_vpi1n")
+metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

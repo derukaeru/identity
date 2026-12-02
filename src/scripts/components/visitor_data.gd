@@ -37,10 +37,8 @@ enum Blood_Types {
 @export var last_name: String = "Doe"
 
 @export var sex: Sex = Sex.MALE
-
-
-@export var blood_type: Blood_Types
-@export var place_of_origin: Places_Of_Origin
+@export var blood_type: Blood_Types = Blood_Types.O
+@export var place_of_origin: Places_Of_Origin = Places_Of_Origin.Saint_Oran
 
 @export_category("Infection Data")
 @export var infected: bool = false

@@ -1,6 +1,11 @@
 class_name SymptomData extends Resource
 
+enum SymptomType {
+	COMMON,
+	SUSPICIOUS,
+	SEVERE
+}
+
 @export var symptom_name: String = ""
-@export var description: String = ""
-@export var severity: int = 1
-@export var is_infected: bool = false
+@export_multiline() var description: String = ""
+@export var type: SymptomType = SymptomType.COMMON

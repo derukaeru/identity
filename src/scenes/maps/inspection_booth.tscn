@@ -34,7 +34,7 @@ texture_filter = 0
 size = Vector3(32, 0.1, 32)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_la05k"]
-size = Vector3(9.391846, 5.414612, 0.35729218)
+size = Vector3(4.3490906, 5.414612, 0.35729218)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vqcny"]
 size = Vector3(0.38049316, 5.414612, 7.484569)
@@ -272,7 +272,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77301025, 0, -0.7668457)
 shape = SubResource("BoxShape3D_2yfux")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="collisions" unique_id=1409589026]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4092917, 2.207306, -5.2547293)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.068044, 2.207306, -5.2547293)
+shape = SubResource("BoxShape3D_la05k")
+debug_color = Color(0, 0, 0, 1)
+
+[node name="CollisionShape3D7" type="CollisionShape3D" parent="collisions" unique_id=2137265314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2128344, 2.207306, -5.2547293)
 shape = SubResource("BoxShape3D_la05k")
 debug_color = Color(0, 0, 0, 1)
 
@@ -371,7 +376,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.313127, 0, -7.6075583)
 [node name="objects" type="Node3D" parent="." unique_id=1276245763]
 
 [node name="deny" type="Area3D" parent="objects" unique_id=1168760912]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.045131616, 2.3062398, -5.9304304)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.045131616, 1.9580715, -5.9304304)
 script = ExtResource("7_87sxx")
 tooltip_text = "RMB to deny visitor"
 metadata/_custom_type_script = "uid://dne60fecxdfcj"
@@ -386,7 +391,7 @@ mesh = SubResource("CylinderMesh_2yfux")
 libraries/ = SubResource("AnimationLibrary_1y3c6")
 
 [node name="approve" type="Area3D" parent="objects" unique_id=1419094690]
-transform = Transform3D(1, 0, 0, 0, 2.9802322e-08, -1, 0, 1, 2.9802322e-08, -0.040380195, 1.9578009, -5.9338)
+transform = Transform3D(1, 0, 0, 0, 2.9802322e-08, -1, 0, 1, 2.9802322e-08, -0.040380195, 2.3045208, -5.9338)
 script = ExtResource("7_87sxx")
 tooltip_text = "RMB to approve visitor"
 metadata/_custom_type_script = "uid://dne60fecxdfcj"

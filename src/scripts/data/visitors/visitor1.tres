@@ -5,4 +5,5 @@
 
 [resource]
 script = ExtResource("1_1xsjv")
+symptoms = Array[ExtResource("2_ljwic")]([null])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"
