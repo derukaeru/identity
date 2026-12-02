@@ -39,3 +39,6 @@ signal spawn_visitor
 
 signal to_end_day
 signal start_day
+
+signal hidden_tooltip
+signal shown_tooltip

@@ -18,6 +18,8 @@ extends CanvasLayer
 @onready var day_end: Label = $day_end
 @onready var day_start: Label = $day_start
 
+@onready var crosshair: ColorRect = $crosshair
+
 @export var rotation_speed: float = 0.002
 var dragging: bool = false
 
@@ -26,6 +28,8 @@ var skip_typing: bool = false
 
 var current_dialogue: String = ""
 var type_speed: float = 0.02
+
+var tooltip_hidden: bool = false
 
 var questions: Array[String] = [
 	"",
@@ -38,6 +42,10 @@ func _ready() -> void:
 	
 	EventManager.show_tooltip.connect(show_tooltip)
 	EventManager.hide_tooltip.connect(hide_tooltip)
+	
+	EventManager.hidden_tooltip.connect(func(): tooltip_hidden = true)
+	EventManager.shown_tooltip.connect(func(): tooltip_hidden = false)
+	
 	EventManager.inspect_item.connect(open_inspection)
 	EventManager.dialogue.connect(type_dialogue)
 	
@@ -63,6 +71,7 @@ func _process(_delta: float) -> void:
 	time_label.text = "time: " + str(int(GameManager.time)) + " / " + str(int(GameManager.max_time))
 
 func show_tooltip(interactable: InteractableComponent) -> void:
+	if tooltip_hidden: return
 	tooltip.text = interactable.tooltip_text
 	tooltip.show()
  
@@ -173,3 +182,12 @@ func to_end_day() -> void:
 
 func start_day() -> void:
 	day_start.hide()
+
+func hide_crosshair() -> void:
+	crosshair.hide()
+
+func show_crosshair() -> void:
+	crosshair.show()
+
+func inspect_part(part_index: int) -> void:
+	pass

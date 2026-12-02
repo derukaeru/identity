@@ -75,13 +75,14 @@ func _input(event: InputEvent) -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not can_look or inspecting: return
+	
 	if event is InputEventMouseMotion:
 		camera.global_rotation.x -= event.relative.y * mouse_sensitivity
 		camera.global_rotation.x = clamp(camera.global_rotation.x, -1.3, 1)
 		camera.global_rotation.y -= event.relative.x * mouse_sensitivity
 
 func _interact() -> void:
-	if in_dialogue: return
+	if in_dialogue or inspecting: return
 	
 	var collider := raycast.get_collider()
 	if collider is Item:
@@ -109,11 +110,13 @@ func close_dialogue() -> void:
 	in_dialogue = false
 	can_look = true
 	continue_movement()
+	EventManager.shown_tooltip.emit()
 
 func open_dialogue() -> void:
 	in_dialogue = true
 	can_look = false
 	stop_movement()
+	EventManager.hidden_tooltip.emit()
 
 func toggle_inspection(marker: Marker3D = null) -> void:
 	if not GameManager.has_visitor: return
@@ -130,14 +133,20 @@ func toggle_inspection(marker: Marker3D = null) -> void:
 		target_transform = inspection_position.global_transform
 		can_look = false
 		stop_movement()
+		
+		ui.hide_crosshair()
 		ui.visitor_inspection.show()
 		Util.mouse_visible()
+		EventManager.hidden_tooltip.emit()
 	else:
 		target_transform = camera_anchor.global_transform
 		can_look = true
 		continue_movement()
+		
+		ui.show_crosshair()
 		ui.visitor_inspection.hide()
 		Util.mouse_captured()
+		EventManager.shown_tooltip.emit()
 	
 	camera_tween = create_tween()
 	camera_tween.set_trans(Tween.TRANS_SINE)

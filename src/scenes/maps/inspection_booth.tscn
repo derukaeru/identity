@@ -409,7 +409,7 @@ libraries/ = SubResource("AnimationLibrary_lmu62")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.509021, 2.2688494, -5.9444294)
 
 [node name="inspection_location" type="Marker3D" parent="objects" unique_id=301145959]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9436998, 2.2591372, -5.2549815)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1071815, 2.2591372, -5.2549815)
 
 [node name="door" type="Area3D" parent="objects" unique_id=709191815]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.4937731)

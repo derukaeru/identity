@@ -16,6 +16,28 @@ bg_color = Color(0, 0, 0, 0.1882353)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e0xvt"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0btli"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e0xvt"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1pr1v"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.86898494, 0.86898494, 0.8689847, 1)
+
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_atyx7"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_t4a08"]
@@ -146,7 +168,6 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="visitor_inspection" type="Control" parent="." unique_id=1740778007]
-visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -172,6 +193,138 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_e0xvt")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_e0xvt")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_e0xvt")
 text = "exit"
+
+[node name="eyes" type="Button" parent="visitor_inspection" unique_id=58643351]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -56.0
+offset_top = 234.0
+offset_right = 57.0
+offset_bottom = 273.0
+grow_horizontal = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0btli")
+
+[node name="mouth" type="Button" parent="visitor_inspection" unique_id=1807289486]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -56.0
+offset_top = 282.0
+offset_right = 57.0
+offset_bottom = 321.0
+grow_horizontal = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_0btli")
+theme_override_styles/focus = SubResource("StyleBoxFlat_0btli")
+
+[node name="neck" type="Button" parent="visitor_inspection" unique_id=803353262]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.0
+offset_top = -67.0
+offset_right = 30.0
+offset_bottom = -17.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_e0xvt")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_e0xvt")
+theme_override_styles/hover = SubResource("StyleBoxFlat_e0xvt")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_e0xvt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_e0xvt")
+
+[node name="arm" type="Button" parent="visitor_inspection" unique_id=1515712839]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -203.0
+offset_top = 78.0
+offset_right = -134.0
+offset_bottom = 311.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/focus = SubResource("StyleBoxFlat_1pr1v")
+
+[node name="arm2" type="Button" parent="visitor_inspection" unique_id=1559330222]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 150.0
+offset_top = 78.0
+offset_right = 219.0
+offset_bottom = 311.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/focus = SubResource("StyleBoxFlat_1pr1v")
+
+[node name="chest" type="Button" parent="visitor_inspection" unique_id=2143990683]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = 48.0
+offset_right = 83.0
+offset_bottom = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/focus = SubResource("StyleBoxFlat_1pr1v")
+
+[node name="stomach" type="Button" parent="visitor_inspection" unique_id=1387162501]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -43.0
+offset_top = 151.0
+offset_right = 62.0
+offset_bottom = 297.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_1pr1v")
+theme_override_styles/focus = SubResource("StyleBoxFlat_1pr1v")
+
+[node name="parts" type="Control" parent="visitor_inspection" unique_id=1669133876]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
 [node name="inspection" type="Control" parent="." unique_id=728602355]
 visible = false
@@ -288,4 +441,11 @@ mouse_filter = 2
 [connection signal="pressed" from="dialogue_container/dialogue_panel/questions/option_2" to="." method="ask_question" binds= [1]]
 [connection signal="pressed" from="dialogue_container/dialogue_panel/questions/option_3" to="." method="ask_question" binds= [2]]
 [connection signal="pressed" from="visitor_inspection/exit" to="." method="hide_visitor_inspection"]
+[connection signal="pressed" from="visitor_inspection/eyes" to="." method="inspect_part" binds= [0]]
+[connection signal="pressed" from="visitor_inspection/mouth" to="." method="inspect_part" binds= [1]]
+[connection signal="pressed" from="visitor_inspection/neck" to="." method="inspect_part" binds= [2]]
+[connection signal="pressed" from="visitor_inspection/arm" to="." method="inspect_part" binds= [3]]
+[connection signal="pressed" from="visitor_inspection/arm2" to="." method="inspect_part" binds= [3]]
+[connection signal="pressed" from="visitor_inspection/chest" to="." method="inspect_part" binds= [4]]
+[connection signal="pressed" from="visitor_inspection/stomach" to="." method="inspect_part" binds= [5]]
 [connection signal="pressed" from="inspection/exit" to="." method="_on_exit_pressed"]
