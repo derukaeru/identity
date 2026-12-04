@@ -4,5 +4,7 @@
 
 [resource]
 script = ExtResource("1_yyary")
+symptom_name = "Abnormal Blinking"
+description = "Irregular blinking pattern, occasionally keeping their eyes open for unusually long periods."
 symptom_sprites = Array[Texture2D]([null])
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

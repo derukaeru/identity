@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_dlll5")
+symptom_name = "Dark Circles"
+description = "Pronounced dark circles are visible beneath both eyes. The subject appears severely fatigued."
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

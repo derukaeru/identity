@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_qrr4n")
+symptom_name = "Bloodshot Eyes"
+description = "Blood dripping down from the eye slits, with several visible veins around the pupils."
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

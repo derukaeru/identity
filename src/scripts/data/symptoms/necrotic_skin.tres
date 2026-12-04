@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_vpi1n")
+symptom_name = "Necrotic Skin"
+description = "Patches of skin appear discolored and deteriorated, with visible signs of tissue damage."
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

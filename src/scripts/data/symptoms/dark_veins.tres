@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_x0akb")
+symptom_name = "Dark Veins"
+description = "Unusual dark discoloration follows the veins beneath the subject's skin, particularly around the neck and arms."
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

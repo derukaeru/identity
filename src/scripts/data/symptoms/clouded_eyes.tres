@@ -4,4 +4,6 @@
 
 [resource]
 script = ExtResource("1_xm3tj")
+symptom_name = "Clouded Eyes"
+description = "A cloudy, greyish film covering the eyes, making the eyes indistiguishable. "
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"
