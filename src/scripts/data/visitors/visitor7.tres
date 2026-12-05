@@ -2,7 +2,16 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_a82vu"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_236sm"]
+[ext_resource type="Resource" uid="uid://byn2peiak74x6" path="res://src/scripts/data/symptoms/dark_circles.tres" id="3_ed5dy"]
+[ext_resource type="Resource" uid="uid://dt83wbryw4k7a" path="res://src/scripts/data/symptoms/trembling.tres" id="4_3ddrb"]
+[ext_resource type="Resource" uid="uid://dx0k4bx4k7o8t" path="res://src/scripts/data/symptoms/sweating.tres" id="5_y3qiy"]
 
 [resource]
 script = ExtResource("1_a82vu")
+first_name = "Lydia"
+last_name = "Mercer"
+sex = 1
+blood_type = 3
+place_of_origin = 0
+symptoms = Array[ExtResource("2_236sm")]([ExtResource("3_ed5dy"), ExtResource("4_3ddrb"), ExtResource("5_y3qiy")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

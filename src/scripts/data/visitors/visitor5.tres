@@ -2,7 +2,13 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_ibmei"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_cef0c"]
+[ext_resource type="Resource" uid="uid://cxfvcvu3sldb4" path="res://src/scripts/data/symptoms/unusual_breathing.tres" id="3_cef0c"]
 
 [resource]
 script = ExtResource("1_ibmei")
+first_name = "Quincy"
+last_name = "Mitchell"
+sex = 1
+blood_type = 2
+symptoms = Array[ExtResource("2_cef0c")]([ExtResource("3_cef0c")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

@@ -6,4 +6,5 @@
 script = ExtResource("1_0mxwq")
 symptom_name = "Muscle Spasms"
 description = "The subject experiences brief, involuntary muscle contractions, causing noticeable movements in their limbs."
+type = 1
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

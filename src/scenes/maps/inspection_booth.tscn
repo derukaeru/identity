@@ -40,7 +40,7 @@ size = Vector3(4.3490906, 5.414612, 0.35729218)
 size = Vector3(0.38049316, 5.414612, 7.484569)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ifoc3"]
-size = Vector3(9.46994, 1.7827148, 1.4453125)
+size = Vector3(9.46994, 1.7827148, 1.996582)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g802v"]
 albedo_texture = ExtResource("3_61erh")
@@ -272,7 +272,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77301025, 0, -0.7668457)
 shape = SubResource("BoxShape3D_2yfux")
 
 [node name="CollisionShape3D2" type="CollisionShape3D" parent="collisions" unique_id=1409589026]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.068044, 2.207306, -5.2547293)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1614237, 2.207306, -5.2547293)
 shape = SubResource("BoxShape3D_la05k")
 debug_color = Color(0, 0, 0, 1)
 
@@ -297,7 +297,7 @@ shape = SubResource("BoxShape3D_vqcny")
 debug_color = Color(0, 0, 0, 1)
 
 [node name="CollisionShape3D6" type="CollisionShape3D" parent="collisions" unique_id=1058998085]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3887444, 0.39135742, -4.3341208)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3887444, 0.39135742, -4.6097555)
 shape = SubResource("BoxShape3D_ifoc3")
 
 [node name="walls" type="Node3D" parent="." unique_id=1322943635]

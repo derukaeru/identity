@@ -2,7 +2,15 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_2rsi2"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_ewp36"]
+[ext_resource type="Resource" uid="uid://bh5l4ufkgrwp8" path="res://src/scripts/data/symptoms/coughing.tres" id="3_u0rao"]
+[ext_resource type="Resource" uid="uid://dx0k4bx4k7o8t" path="res://src/scripts/data/symptoms/sweating.tres" id="4_pc2rq"]
 
 [resource]
 script = ExtResource("1_2rsi2")
+first_name = "Eleanor"
+last_name = "Graves"
+sex = 1
+blood_type = 3
+place_of_origin = 2
+symptoms = Array[ExtResource("2_ewp36")]([ExtResource("3_u0rao"), ExtResource("4_pc2rq")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

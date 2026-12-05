@@ -2,7 +2,15 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_n0iyq"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_8kl0h"]
+[ext_resource type="Resource" uid="uid://dt83wbryw4k7a" path="res://src/scripts/data/symptoms/trembling.tres" id="3_8kl0h"]
+[ext_resource type="Resource" uid="uid://8illwgt32ujk" path="res://src/scripts/data/symptoms/jaw_spasms.tres" id="4_2flci"]
 
 [resource]
 script = ExtResource("1_n0iyq")
+first_name = "Rye"
+last_name = "Coll"
+sex = 1
+place_of_origin = 1
+infected = true
+symptoms = Array[ExtResource("2_8kl0h")]([ExtResource("3_8kl0h"), ExtResource("4_2flci")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

@@ -2,7 +2,18 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_ul5je"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_myffh"]
+[ext_resource type="Resource" uid="uid://ciu3dbb2eqjuk" path="res://src/scripts/data/symptoms/clouded_eyes.tres" id="3_xibkr"]
+[ext_resource type="Resource" uid="uid://8illwgt32ujk" path="res://src/scripts/data/symptoms/jaw_spasms.tres" id="4_gh5h3"]
+[ext_resource type="Resource" uid="uid://cowa1ienlwmd3" path="res://src/scripts/data/symptoms/abnormal_blinking.tres" id="5_rx1cv"]
+[ext_resource type="Resource" uid="uid://dx0k4bx4k7o8t" path="res://src/scripts/data/symptoms/sweating.tres" id="6_omo8p"]
+[ext_resource type="Resource" uid="uid://dt83wbryw4k7a" path="res://src/scripts/data/symptoms/trembling.tres" id="7_qcf1b"]
+[ext_resource type="Resource" uid="uid://bh5l4ufkgrwp8" path="res://src/scripts/data/symptoms/coughing.tres" id="8_rnkpy"]
 
 [resource]
 script = ExtResource("1_ul5je")
+first_name = "Joe"
+last_name = "Bart"
+place_of_origin = 8
+infected = true
+symptoms = Array[ExtResource("2_myffh")]([ExtResource("3_xibkr"), ExtResource("4_gh5h3"), ExtResource("5_rx1cv"), ExtResource("6_omo8p"), ExtResource("7_qcf1b"), ExtResource("8_rnkpy")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

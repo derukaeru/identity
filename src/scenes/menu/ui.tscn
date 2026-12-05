@@ -129,19 +129,19 @@ offset_bottom = -13.0
 [node name="option_1" type="Button" parent="dialogue_container/dialogue_panel/questions" unique_id=1716677889]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_2yfux")
 
 [node name="option_2" type="Button" parent="dialogue_container/dialogue_panel/questions" unique_id=898515675]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_2yfux")
 
 [node name="option_3" type="Button" parent="dialogue_container/dialogue_panel/questions" unique_id=432196427]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 theme_override_styles/normal = SubResource("StyleBoxFlat_2yfux")
 
 [node name="continue" type="TextureRect" parent="dialogue_container/dialogue_panel" unique_id=927743436]

@@ -6,4 +6,5 @@
 script = ExtResource("1_pwsb8")
 symptom_name = "Skin Lesions"
 description = "Several irregular marks and lesions are visible across the subject's skin. Their origin cannot be determined through visual inspection alone."
+type = 1
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

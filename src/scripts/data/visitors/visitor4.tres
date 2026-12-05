@@ -2,7 +2,15 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_1ys5e"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_kfsuj"]
+[ext_resource type="Resource" uid="uid://ciu3dbb2eqjuk" path="res://src/scripts/data/symptoms/clouded_eyes.tres" id="4_y84ep"]
+[ext_resource type="Resource" uid="uid://dx0k4bx4k7o8t" path="res://src/scripts/data/symptoms/sweating.tres" id="5_16iea"]
 
 [resource]
 script = ExtResource("1_1ys5e")
+first_name = "Thom"
+last_name = "Whitaker"
+blood_type = 1
+place_of_origin = 7
+infected = true
+symptoms = Array[ExtResource("2_kfsuj")]([ExtResource("4_y84ep"), ExtResource("5_16iea")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

@@ -39,11 +39,12 @@ enum Blood_Types {
 @export var sex: Sex = Sex.MALE
 @export var blood_type: Blood_Types = Blood_Types.O
 @export var place_of_origin: Places_Of_Origin = Places_Of_Origin.Saint_Oran
+@export var occupation: String = ""
 
 @export_category("Infection Data")
 @export var infected: bool = false
 @export var dialogue: Array[String] = ["Hello."]
-@export var answers: Array[String] = ["", "", ""]
+@export var answers: Array[String] = ["...", "...", "..."]
 @export var symptoms: Array[SymptomData]
 
 @export_category("Date of Birth")

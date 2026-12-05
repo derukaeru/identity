@@ -2,8 +2,14 @@
 
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="1_1xsjv"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_ljwic"]
+[ext_resource type="Resource" uid="uid://dx0k4bx4k7o8t" path="res://src/scripts/data/symptoms/sweating.tres" id="3_uxx2v"]
+[ext_resource type="Resource" uid="uid://byn2peiak74x6" path="res://src/scripts/data/symptoms/dark_circles.tres" id="4_2mhfe"]
 
 [resource]
 script = ExtResource("1_1xsjv")
-symptoms = Array[ExtResource("2_ljwic")]([null])
+first_name = "Darius"
+last_name = "Morgan"
+place_of_origin = 2
+dialogue = Array[String](["Hello. P-please let me in. T-this is my ID."])
+symptoms = Array[ExtResource("2_ljwic")]([ExtResource("3_uxx2v"), ExtResource("4_2mhfe")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

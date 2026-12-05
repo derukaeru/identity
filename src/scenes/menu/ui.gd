@@ -33,9 +33,9 @@ var type_speed: float = 0.02
 var tooltip_hidden: bool = false
 
 var questions: Array[String] = [
-	"",
-	"",
-	""
+	"Where did you come from?",
+	"What were you doing before all this?",
+	"What is your purpose in the city?"
 ]
 
 func _ready() -> void:
@@ -122,6 +122,7 @@ func show_dialogue() -> void:
 	dialogue_container.show()
 	Util.mouse_visible()
 	continue_icon.hide()
+	set_questions()
 	EventManager.open_dialogue.emit()
 
 func _dialogue_finished() -> void:
