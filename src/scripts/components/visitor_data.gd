@@ -44,7 +44,7 @@ enum Blood_Types {
 @export_category("Infection Data")
 @export var infected: bool = false
 @export var dialogue: Array[String] = ["Hello."]
-@export var answers: Array[String] = ["...", "...", "..."]
+@export var answers: Array[Array] = [["..."], ["..."], ["..."]]
 @export var symptoms: Array[SymptomData]
 
 @export_category("Date of Birth")

@@ -27,7 +27,8 @@ var dragging: bool = false
 var is_typing: bool = false
 var skip_typing: bool = false
 
-var current_dialogue: String = ""
+var current_dialogue: Array = [""]
+var current_dialog_index: int = 0
 var type_speed: float = 0.02
 
 var tooltip_hidden: bool = false
@@ -84,32 +85,45 @@ func hide_tooltip() -> void:
 func type_letter(letter: String) -> void:
 	dialogue.text += letter
 
-func type_dialogue(dialog: String) -> void:
+func type_dialogue(dialog: Array) -> void:
 	if is_typing: return
 	clear_dialogue()
 	
 	current_dialogue = dialog
 	show_dialogue()
 	
+	type_line(current_dialogue[current_dialog_index])
+ 
+func type_line(line: String) -> void:
+	if current_dialogue.size() <= current_dialog_index: 
+		return EventManager.dialogue_finished.emit()
+	
+	dialogue.text = ""
+	
 	is_typing = true
 	skip_typing = false
 	
-	for i in range(dialog.length()):
+	for i in range(current_dialogue[current_dialog_index].length()):
 		if skip_typing:
 			break
 		
-		dialogue.text += dialog[i]
+		dialogue.text += line[i]
 		await get_tree().create_timer(type_speed, false).timeout
 	
 	is_typing = false
 	skip_typing = false
 	
 	EventManager.dialogue_finished.emit()
- 
+
 func clear_dialogue() -> void:
 	dialogue.text = ""
-	current_dialogue = ""
+	current_dialogue = []
+	current_dialog_index = 0
 	continue_icon.hide()
+	questions_container.hide()
+	
+	is_typing = false
+	skip_typing = false
 
 func hide_dialogue() -> void:
 	dialogue_container.hide()
@@ -126,7 +140,8 @@ func show_dialogue() -> void:
 	EventManager.open_dialogue.emit()
 
 func _dialogue_finished() -> void:
-	questions_container.show()
+	if current_dialog_index >= current_dialogue.size() - 1:
+		questions_container.show()
 	continue_icon.show()
 
 func _input(event: InputEvent) -> void:
@@ -174,8 +189,13 @@ func dialogue_panel_clicked(event: InputEvent) -> void:
 	if event is InputEventMouseButton and event.is_pressed():
 		if is_typing:
 			skip_typing = true
+			dialogue.text = current_dialogue[current_dialog_index]
 		else:
-			hide_dialogue()
+			if current_dialog_index < current_dialogue.size() - 1:
+				current_dialog_index += 1
+				type_line(current_dialogue[current_dialog_index])
+			else:
+				hide_dialogue()
 
 func open_visitor_inspection() -> void:
 	visitor_inspection.show()

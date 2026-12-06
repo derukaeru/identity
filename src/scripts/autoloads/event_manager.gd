@@ -25,7 +25,7 @@ signal ask_question(index: int)
 signal deny_visitor
 signal approve_visitor
 
-signal dialogue(text: String)
+signal dialogue(texts: Array)
 signal dialogue_finished
 signal close_dialogue
 signal open_dialogue

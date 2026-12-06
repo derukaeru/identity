@@ -11,6 +11,6 @@ first_name = "Darius"
 last_name = "Morgan"
 place_of_origin = 2
 occupation = "Carpenter"
-dialogue = Array[String](["Hello. P-please let me in. T-this is my ID."])
+dialogue = Array[String](["Hello. P-please let me in. T-this is my ID.", "I'm just looking for shelter."])
 symptoms = Array[ExtResource("2_ljwic")]([ExtResource("3_uxx2v"), ExtResource("4_2mhfe")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

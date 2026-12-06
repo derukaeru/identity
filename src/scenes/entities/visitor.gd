@@ -63,7 +63,7 @@ func denied() -> void:
 	EventManager.move_visitor.emit(self)
 
 func _on_interactable_component_interacted() -> void:
-	EventManager.dialogue.emit("Hello.")
+	EventManager.dialogue.emit(data.dialogue)
 
 func has_arrived() -> bool:
 	if progress_ratio >= 1.0: return true
@@ -84,7 +84,9 @@ func give_id() -> void:
 func asked_question(index: int) -> void:
 	if index >= data.answers.size(): 
 		EventManager.dialogue.emit("...")
-	else: EventManager.dialogue.emit(data.answers[index])
+	else: 
+		var ans: Array = data.answers[index]
+		EventManager.dialogue.emit(ans)
 
 func leave() -> void:
 	for c in items:
