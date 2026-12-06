@@ -61,9 +61,12 @@ func spawn_visitor() -> void:
 	if visitor_data_list.is_empty(): return
 	
 	var visitor: Visitor = load(Registry.UID["visitor"]).instantiate()
+	var random_data: VisitorData 
 	
-	var index: int = randi_range(0, visitor_data_list.size() - 1)
-	var random_data: VisitorData = visitor_data_list.pop_at(index)
+	if visitor_data_list.is_empty():
+		random_data = VisitorData.new()
+	else:
+		random_data = visitor_data_list.pop_at(0)
 	
 	visitor.data = random_data
 	idle_path.add_child(visitor)

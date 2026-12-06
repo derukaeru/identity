@@ -10,5 +10,6 @@ first_name = "Quincy"
 last_name = "Mitchell"
 sex = 1
 blood_type = 2
+occupation = "Nurse"
 symptoms = Array[ExtResource("2_cef0c")]([ExtResource("3_cef0c")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

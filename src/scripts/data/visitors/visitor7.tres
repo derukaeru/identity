@@ -13,5 +13,6 @@ last_name = "Mercer"
 sex = 1
 blood_type = 3
 place_of_origin = 0
+occupation = "Physician"
 symptoms = Array[ExtResource("2_236sm")]([ExtResource("3_ed5dy"), ExtResource("4_3ddrb"), ExtResource("5_y3qiy")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

@@ -11,6 +11,7 @@ first_name = "Thom"
 last_name = "Whitaker"
 blood_type = 1
 place_of_origin = 7
+occupation = "Metalsmith"
 infected = true
 symptoms = Array[ExtResource("2_kfsuj")]([ExtResource("4_y84ep"), ExtResource("5_16iea")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

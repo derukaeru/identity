@@ -11,6 +11,7 @@ first_name = "Rye"
 last_name = "Coll"
 sex = 1
 place_of_origin = 1
+occupation = "Aircraft Engineer"
 infected = true
 symptoms = Array[ExtResource("2_8kl0h")]([ExtResource("3_8kl0h"), ExtResource("4_2flci")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"

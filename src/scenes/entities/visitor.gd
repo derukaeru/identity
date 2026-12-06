@@ -16,6 +16,8 @@ enum STATES {
 var gave_id: bool = false
 var accepted: bool = false
 
+var items: Array[Item] = []
+
 @export var speed: float = 2.0
 
 func _ready() -> void:
@@ -37,7 +39,7 @@ func _process(delta: float) -> void:
 				else:
 					EventManager.visitor_left.emit()
 				
-				queue_free()
+				leave()
 		STATES.ENTERING:
 			progress += speed * delta
 			
@@ -74,9 +76,18 @@ func give_id() -> void:
 	var id: Item = load(Registry.UID["id"]).instantiate()
 	id.data = data
 	
+	items.append(id)
+	
 	EventManager.add_item.emit(id)
+	id.global_position += Vector3(randf_range(-0.5, 0.5), 0, randf_range(-0.5, 0.5))
 
 func asked_question(index: int) -> void:
 	if index >= data.answers.size(): 
 		EventManager.dialogue.emit("...")
 	else: EventManager.dialogue.emit(data.answers[index])
+
+func leave() -> void:
+	for c in items:
+		c.queue_free()
+	
+	queue_free()

@@ -147,8 +147,13 @@ func open_inspection(item: Item = null) -> void:
 	
 	for c in object_pivot.get_children():
 		object_pivot.remove_child(c)
-		
-	object_pivot.add_child(item.duplicate())
+	
+	var dupe_item: Item = item.duplicate()
+	
+	object_pivot.add_child(dupe_item)
+	dupe_item.global_position = Vector3.ZERO
+	dupe_item.position = Vector3.ZERO
+	
 	object_pivot.scale = object_pivot.scale * item.inspect_scale
 
 func _on_exit_pressed() -> void:
@@ -198,7 +203,6 @@ func inspect_part(part_index: int) -> void:
 	for child in parts_container.get_children():
 		child.queue_free()
 	
-	parts_container.show()
 	match part_index:
 		0:
 			pass
@@ -212,6 +216,7 @@ func inspect_part(part_index: int) -> void:
 			pass
 		5: 
 			pass
+	parts_container.show()
 
 func _on_parts_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:

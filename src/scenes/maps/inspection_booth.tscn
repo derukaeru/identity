@@ -428,7 +428,7 @@ mesh = SubResource("BoxMesh_1i64p")
 transform = Transform3D(0.7704379, 0, -0.6375151, 0, 1, 0, 0.6375151, 0, 0.7704379, 6.664296, 1.2467563, -5.217276)
 
 [node name="items" type="Node3D" parent="." unique_id=1048745679]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2847733, -5.524642)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2909526, -5.524642)
 
 [connection signal="interacted" from="objects/deny" to="." method="_on_deny_interacted"]
 [connection signal="interacted" from="objects/approve" to="." method="_on_approve_interacted"]

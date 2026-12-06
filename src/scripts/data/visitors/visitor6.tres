@@ -14,6 +14,7 @@ script = ExtResource("1_ul5je")
 first_name = "Joe"
 last_name = "Bart"
 place_of_origin = 8
+occupation = "Psychologist"
 infected = true
 symptoms = Array[ExtResource("2_myffh")]([ExtResource("3_xibkr"), ExtResource("4_gh5h3"), ExtResource("5_rx1cv"), ExtResource("6_omo8p"), ExtResource("7_qcf1b"), ExtResource("8_rnkpy")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"
