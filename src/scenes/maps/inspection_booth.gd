@@ -87,17 +87,19 @@ func _on_lever_interacted() -> void:
 
 func visitor_left() -> void:
 	if not GameManager.day_running: 
-		EventManager.to_end_day.emit()
-		can_end_day = true
-		return
-	spawn_visitor()
+		day_ends()
+	else:
+		spawn_visitor()
 
 func visitor_entered() -> void:
 	if not GameManager.day_running: 
-		EventManager.to_end_day.emit()
-		can_end_day = true
-		return
-	spawn_visitor()
+		day_ends()
+	else:
+		spawn_visitor()
+
+func day_ends() -> void:
+	EventManager.to_end_day.emit()
+	can_end_day = true
 
 func _on_door_interacted() -> void:
 	if not can_end_day: return

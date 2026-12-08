@@ -13,5 +13,6 @@ sex = 1
 blood_type = 3
 place_of_origin = 2
 occupation = "Kindergarten Teacher"
+dialogue = Array[String](["Hello.", ""])
 symptoms = Array[ExtResource("2_ewp36")]([ExtResource("3_u0rao"), ExtResource("4_pc2rq")])
 metadata/_custom_type_script = "uid://crgeu2p3bitis"
