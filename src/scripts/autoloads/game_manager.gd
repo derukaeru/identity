@@ -10,6 +10,16 @@ var has_visitor: bool = false
 var max_time: float = 240.0 # seconds
 var time: float = 0.0
 
+var visitor_data_list: Array[VisitorData] = [
+	preload("res://src/scripts/data/visitors/visitor1.tres"),
+	preload("res://src/scripts/data/visitors/visitor2.tres"),
+	preload("res://src/scripts/data/visitors/visitor3.tres"),
+	preload("res://src/scripts/data/visitors/visitor4.tres"),
+	preload("res://src/scripts/data/visitors/visitor5.tres"),
+	preload("res://src/scripts/data/visitors/visitor6.tres"),
+	preload("res://src/scripts/data/visitors/visitor7.tres"),
+]
+
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	

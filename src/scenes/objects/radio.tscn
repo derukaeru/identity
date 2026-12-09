@@ -10,6 +10,7 @@ size = Vector3(0.70274353, 0.37590027, 0.3380432)
 
 [node name="radio" type="Area3D" unique_id=1792098148]
 script = ExtResource("1_wnrfo")
+tooltip_text = "Turn off to start day"
 metadata/_custom_type_script = "uid://dne60fecxdfcj"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=503284191]

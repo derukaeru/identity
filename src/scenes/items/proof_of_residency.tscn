@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dgty0mmb1b54l"]
+
+[ext_resource type="Script" uid="uid://dsfxwcrgc4qbm" path="res://src/scenes/items/proof_of_residency.gd" id="1_qxenc"]
+
+[node name="proof_of_residency" type="Area3D" unique_id=204195067]
+script = ExtResource("1_qxenc")
+item_name = "proof_of_residency"
+metadata/_custom_type_script = "uid://cb3wx8q3miqy4"

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bj7ka0vi1uekk"]
+
+[ext_resource type="Script" uid="uid://bksph2diig4ay" path="res://src/scenes/items/medical_certificate.gd" id="1_rqd8f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yfux"]
+
+[node name="medical_certificate" type="Area3D" unique_id=1648977641]
+script = ExtResource("1_rqd8f")
+item_name = "medical_certificate"
+metadata/_custom_type_script = "uid://cb3wx8q3miqy4"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1320145499]
+shape = SubResource("BoxShape3D_2yfux")

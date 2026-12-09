@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cf4xnlemnpcur"]
+
+[ext_resource type="Script" uid="uid://phemjd8fka78" path="res://src/scenes/items/employment_certificate.gd" id="1_cqejs"]
+
+[node name="employment_certificate" type="Area3D" unique_id=702870099]
+script = ExtResource("1_cqejs")
+item_name = "employment_certificate"
+metadata/_custom_type_script = "uid://cb3wx8q3miqy4"

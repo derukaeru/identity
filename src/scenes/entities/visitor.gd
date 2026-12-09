@@ -17,6 +17,7 @@ var gave_id: bool = false
 var accepted: bool = false
 
 var items: Array[Item] = []
+var searches: int = 3
 
 @export var speed: float = 2.0
 
@@ -80,6 +81,9 @@ func give_id() -> void:
 	
 	EventManager.add_item.emit(id)
 	id.global_position += Vector3(randf_range(-0.5, 0.5), 0, randf_range(-0.5, 0.5))
+
+func give_item() -> void:
+	pass
 
 func asked_question(index: int) -> void:
 	if index >= data.answers.size(): 

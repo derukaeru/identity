@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bjdcq02adfegu"]
+
+[ext_resource type="Script" uid="uid://cntlikv1aymle" path="res://src/scenes/items/travel_permit.gd" id="1_l67ku"]
+
+[node name="travel_permit" type="Area3D" unique_id=2047573295]
+script = ExtResource("1_l67ku")
+item_name = "travel_permit"
+metadata/_custom_type_script = "uid://cb3wx8q3miqy4"
