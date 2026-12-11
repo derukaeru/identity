@@ -6,4 +6,5 @@
 script = ExtResource("1_6ip43")
 symptom_name = "Trembling"
 description = "The subject's hands and fingers shake intermittently, making it difficult to remain completely still."
+body_part = 3
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

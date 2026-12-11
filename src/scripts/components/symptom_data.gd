@@ -12,7 +12,8 @@ enum BodyParts {
 	neck,
 	arm,
 	chest,
-	stomach
+	stomach,
+	legs
 }
 
 @export var symptom_name: String = ""

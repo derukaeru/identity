@@ -7,4 +7,5 @@ script = ExtResource("1_dxgqy")
 symptom_name = "Jaw Spasms"
 description = "The subject's jaw makes sudden, involuntary movements. The spasms appear difficult to control."
 type = 2
+body_part = 1
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

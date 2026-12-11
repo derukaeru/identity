@@ -6,4 +6,5 @@
 script = ExtResource("1_p2sby")
 symptom_name = "Unusual Breathing"
 description = "The subject's breathing is irregular, with occasional pauses and unusually shallow breaths."
+body_part = 5
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

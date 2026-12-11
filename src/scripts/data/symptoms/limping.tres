@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SymptomData" format=3 uid="uid://cvjxh3675pmkc"]
+
+[ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="1_1iy46"]
+
+[resource]
+script = ExtResource("1_1iy46")
+symptom_name = "Limping"
+description = "The subject shows signs of "
+body_part = 6
+metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

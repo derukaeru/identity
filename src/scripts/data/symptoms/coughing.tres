@@ -6,4 +6,5 @@
 script = ExtResource("1_momav")
 symptom_name = "Coughing"
 description = "The subject has a persistent cough that occurs at irregular intervals."
+body_part = 1
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"
