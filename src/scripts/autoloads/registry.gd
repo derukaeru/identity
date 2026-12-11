@@ -14,4 +14,6 @@ var UID: Dictionary = {
 	"id": "uid://b48tkcuhiqvuf",
 	
 	"end_day_screen": "uid://bs33meowgk723",
+	
+	"radio_static": "uid://i2pmh63ouwrx",
 }

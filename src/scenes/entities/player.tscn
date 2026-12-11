@@ -30,7 +30,3 @@ mesh = SubResource("CapsuleMesh_2yfux")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=173642952]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_2yfux")
-
-[node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1203625168]
-doppler_tracking = 2
-current = true

@@ -40,7 +40,7 @@ size = Vector3(2.3890915, 5.414612, 0.6464195)
 size = Vector3(4.4857006, 5.414612, 0.75218105)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_la05k"]
-size = Vector3(4.7220993, 5.414612, 0.6464195)
+size = Vector3(9.246687, 5.414612, 0.6464195)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vqcny"]
 size = Vector3(0.38049316, 5.414612, 7.484569)
@@ -291,7 +291,7 @@ shape = SubResource("BoxShape3D_gaait")
 debug_color = Color(0, 0, 0, 1)
 
 [node name="CollisionShape3D3" type="CollisionShape3D" parent="collisions" unique_id=1205074552]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4840088, 2.207306, 2.4374294)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4135046, 2.207306, 2.4374294)
 shape = SubResource("BoxShape3D_la05k")
 debug_color = Color(0, 0, 0, 1)
 
