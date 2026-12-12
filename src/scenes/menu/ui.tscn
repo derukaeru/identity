@@ -440,7 +440,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[connection signal="gui_input" from="dialogue_container/dialogue_panel" to="." method="dialogue_panel_clicked"]
+[connection signal="gui_input" from="dialogue_container" to="." method="dialogue_panel_clicked"]
 [connection signal="pressed" from="dialogue_container/dialogue_panel/questions/option_1" to="." method="ask_question" binds= [0]]
 [connection signal="pressed" from="dialogue_container/dialogue_panel/questions/option_2" to="." method="ask_question" binds= [1]]
 [connection signal="pressed" from="dialogue_container/dialogue_panel/questions/option_3" to="." method="ask_question" binds= [2]]

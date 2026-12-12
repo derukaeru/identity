@@ -4,6 +4,9 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fbi7p"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_2yfux"]
+font_size = 96
+
 [node name="title_screen" type="Control" unique_id=198211424]
 layout_mode = 3
 anchors_preset = 15
@@ -73,6 +76,15 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
 text = "exit"
+
+[node name="title" type="Label" parent="." unique_id=1078507567]
+layout_mode = 0
+offset_left = 109.0
+offset_top = 139.0
+offset_right = 397.0
+offset_bottom = 267.0
+text = "identity"
+label_settings = SubResource("LabelSettings_2yfux")
 
 [connection signal="pressed" from="menu/start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="menu/settings" to="." method="_on_settings_pressed"]

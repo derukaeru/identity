@@ -3,6 +3,8 @@
 [ext_resource type="Script" uid="uid://b5ews087r4dpx" path="res://src/scenes/menu/end_day_screen.gd" id="1_vimxp"]
 [ext_resource type="Shader" uid="uid://d0rjqt1goxskn" path="res://src/assets/shaders/fear.gdshader" id="2_q6gm6"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fbi7p"]
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3gtv7"]
 shader = ExtResource("2_q6gm6")
 shader_parameter/aberration_strength = 0.4450000211375
@@ -45,7 +47,12 @@ offset_right = 135.0
 offset_bottom = -99.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
 text = "next day"
 
 [node name="shader" type="ColorRect" parent="." unique_id=336473797]

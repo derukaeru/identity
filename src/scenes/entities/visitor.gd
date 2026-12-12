@@ -80,7 +80,7 @@ func give_id() -> void:
 	items.append(id)
 	
 	EventManager.add_item.emit(id)
-	id.global_position += Vector3(randf_range(-0.5, 0.5), 0, randf_range(-0.5, 0.5))
+	id.global_position += Vector3(randf_range(-0.4, 0.4), 0, randf_range(-0.4, 0.4))
 
 func give_item() -> void:
 	pass
