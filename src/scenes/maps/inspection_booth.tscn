@@ -14,6 +14,8 @@
 [ext_resource type="PackedScene" uid="uid://4nk3rswgmupw" path="res://src/assets/models/desk/desk2_alt4_weathered.fbx" id="10_lmu62"]
 [ext_resource type="PackedScene" uid="uid://cuiq4n8bkn2ul" path="res://src/assets/models/desk/desk2_alt_weathered.fbx" id="11_yqhsb"]
 [ext_resource type="PackedScene" uid="uid://m2g7ccqhbv05" path="res://src/assets/models/desk_stuff/paper_stack.fbx" id="14_tlxyp"]
+[ext_resource type="PackedScene" uid="uid://b5bn34vkgqvvr" path="res://src/assets/models/desk_stuff/mug.fbx" id="15_tlxyp"]
+[ext_resource type="PackedScene" uid="uid://y0muo2ls4njf" path="res://src/assets/models/desk_stuff/square_desklamp.glb" id="16_qv6sf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_87sxx"]
 albedo_texture = ExtResource("6_5x8ml")
@@ -458,7 +460,7 @@ material_override = SubResource("StandardMaterial3D_lmu62")
 mesh = SubResource("BoxMesh_1i64p")
 
 [node name="radio" parent="objects" unique_id=1792098148 instance=ExtResource("8_gaait")]
-transform = Transform3D(0.7704379, 0, -0.6375151, 0, 1, 0, 0.6375151, 0, 0.7704379, 6.664296, 1.2467563, -5.217276)
+transform = Transform3D(0.8506747, 0, -0.5256925, 0, 1, 0, 0.5256925, 0, 0.8506747, 5.84383, 1.2467563, -5.4264383)
 
 [node name="desk2_corner_weathered" parent="objects" unique_id=1547910757 instance=ExtResource("9_lmu62")]
 transform = Transform3D(-6.163306e-08, 0, -1.41, 0, 1.41, 0, 1.41, 0, -6.163306e-08, 6.118, 0.001, -4.8040094)
@@ -470,16 +472,22 @@ transform = Transform3D(1.41, 0, 0, 0, 1.41, 0, 0, 0, 1.41, 3.1024685, 0, -5.580
 transform = Transform3D(1.41, 0, 0, 0, 1.41, 0, 0, 0, 1.41, 0.092, 0.001, -5.568)
 
 [node name="paper_stack" parent="objects" unique_id=2029576485 instance=ExtResource("14_tlxyp")]
-transform = Transform3D(1.3686291, 0, 0.9126221, 0, 1.6449999, 0, -0.9126221, 0, 1.3686291, 6.6975436, 1.4865847, -3.7337458)
+transform = Transform3D(1.3686291, 0, 0.9126221, 0, 1.6449999, 0, -0.9126221, 0, 1.3686291, 6.8605995, 1.4865847, -4.1673656)
 
 [node name="book_case" parent="objects" unique_id=1069648621 instance=ExtResource("5_muty0")]
 transform = Transform3D(-6.9063994e-08, 0, -1.99, 0, 1.58, 0, 1.58, 0, -8.6985665e-08, 7.1946807, 0.049999982, -1.2103466)
 
 [node name="paper_stack_large" parent="objects" unique_id=1127189821 instance=ExtResource("6_ss21t")]
-transform = Transform3D(1.3879356, 0, -0.8829834, 0, 1.645, 0, 0.8829834, 0, 1.3879356, 6.7115574, 1.2898012, -3.7451506)
+transform = Transform3D(1.3879356, 0, -0.8829834, 0, 1.645, 0, 0.8829834, 0, 1.3879356, 6.8746133, 1.2898012, -4.1787705)
+
+[node name="mug" parent="objects" unique_id=1574266967 instance=ExtResource("15_tlxyp")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.5689993, 1.2609217, -5.323101)
 
 [node name="items" type="Node3D" parent="." unique_id=1048745679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2909526, -5.524642)
+
+[node name="square_desklamp2" parent="." unique_id=1340454623 instance=ExtResource("16_qv6sf")]
+transform = Transform3D(1.4831719, 0, -1.3417158, 0, 2, 0, 1.3417158, 0, 1.4831719, 7.067322, 1.2827148, -5.4935007)
 
 [connection signal="interacted" from="objects/deny" to="." method="_on_deny_interacted"]
 [connection signal="interacted" from="objects/approve" to="." method="_on_approve_interacted"]
