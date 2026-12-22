@@ -269,6 +269,9 @@ albedo_texture = ExtResource("2_vqcny")
 [sub_resource type="BoxMesh" id="BoxMesh_1i64p"]
 size = Vector3(1.8679199, 3.2073364, 0.0859375)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_cx2a6"]
+size = Vector3(0.22250366, 0.3717041, 0.32720947)
+
 [node name="inspection_booth" type="Node3D" unique_id=307662637]
 script = ExtResource("1_vn5op")
 
@@ -385,8 +388,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7983742, 4.9650903, -2.6087
 mesh = SubResource("BoxMesh_2yfux")
 
 [node name="SpotLight3D" type="SpotLight3D" parent="light" unique_id=1936480614]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.032330513, -0.17164612, 0)
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.032330513, -0.06653166, 0)
+shadow_enabled = true
 spot_range = 12.97767
+spot_attenuation = 0.8
 spot_angle = 80.51251
 
 [node name="enter_path" type="Path3D" parent="." unique_id=2136559019]
@@ -483,14 +488,30 @@ transform = Transform3D(1.3879356, 0, -0.8829834, 0, 1.645, 0, 0.8829834, 0, 1.3
 [node name="mug" parent="objects" unique_id=1574266967 instance=ExtResource("15_tlxyp")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.5689993, 1.2609217, -5.323101)
 
+[node name="desklamp" type="Area3D" parent="objects" unique_id=1840329892]
+transform = Transform3D(1.4831719, 0, -1.3417158, 0, 2, 0, 1.3417158, 0, 1.4831719, 7.067322, 1.2827148, -5.4935007)
+script = ExtResource("7_87sxx")
+metadata/_custom_type_script = "uid://dne60fecxdfcj"
+
+[node name="SpotLight3D" type="SpotLight3D" parent="objects/desklamp" unique_id=1253418785]
+transform = Transform3D(0.7071067, 0.7071069, 3.0908623e-08, 0, -4.371139e-08, 1, 0.7071069, -0.7071067, -3.0908616e-08, 0.01709795, 0.2963817, 0.15101242)
+shadow_enabled = true
+spot_range = 1.06
+spot_attenuation = 2.3
+spot_angle = 55.25
+
+[node name="square_desklamp2" parent="objects/desklamp" unique_id=1340454623 instance=ExtResource("16_qv6sf")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="objects/desklamp" unique_id=67921220]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005966425, 0.15899658, 0.04745531)
+shape = SubResource("BoxShape3D_cx2a6")
+
 [node name="items" type="Node3D" parent="." unique_id=1048745679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2909526, -5.524642)
-
-[node name="square_desklamp2" parent="." unique_id=1340454623 instance=ExtResource("16_qv6sf")]
-transform = Transform3D(1.4831719, 0, -1.3417158, 0, 2, 0, 1.3417158, 0, 1.4831719, 7.067322, 1.2827148, -5.4935007)
 
 [connection signal="interacted" from="objects/deny" to="." method="_on_deny_interacted"]
 [connection signal="interacted" from="objects/approve" to="." method="_on_approve_interacted"]
 [connection signal="interacted" from="objects/lever" to="." method="_on_lever_interacted"]
 [connection signal="interacted" from="objects/door" to="." method="_on_door_interacted"]
 [connection signal="interacted" from="objects/radio" to="." method="_on_radio_interacted"]
+[connection signal="interacted" from="objects/desklamp" to="." method="_on_desklamp_interacted"]

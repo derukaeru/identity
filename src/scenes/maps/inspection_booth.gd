@@ -102,3 +102,6 @@ func _on_radio_interacted() -> void:
 	EventManager.start_day.emit()
 	
 	spawn_visitor()
+
+func _on_desklamp_interacted() -> void:
+	$objects/desklamp/SpotLight3D.visible = !$objects/desklamp/SpotLight3D.visible

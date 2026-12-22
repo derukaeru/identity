@@ -41,7 +41,7 @@ var questions: Array[String] = [
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
-	
+	3
 	EventManager.show_tooltip.connect(show_tooltip)
 	EventManager.hide_tooltip.connect(hide_tooltip)
 	
