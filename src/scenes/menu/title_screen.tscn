@@ -1,11 +1,23 @@
 [gd_scene format=3 uid="uid://dix67ojrdr6ht"]
 
 [ext_resource type="Script" uid="uid://cmw0sg2dd1o71" path="res://src/scenes/menu/title_screen.gd" id="1_4v2w5"]
+[ext_resource type="Shader" uid="uid://d0rjqt1goxskn" path="res://src/assets/shaders/fear.gdshader" id="2_4v2w5"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fbi7p"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_2yfux"]
 font_size = 96
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g66e4"]
+shader = ExtResource("2_4v2w5")
+shader_parameter/aberration_strength = 0.4450000211375
+shader_parameter/blur_strength = 2.0
+shader_parameter/noise_strength = 0.00400000019
+shader_parameter/vignette_strength = 0.78
+shader_parameter/scanline_strength = 0.016
+shader_parameter/distortion_strength = 0.1
+shader_parameter/ghost_strength = 0.0
+shader_parameter/flicker_strength = 0.005
 
 [node name="title_screen" type="Control" unique_id=198211424]
 layout_mode = 3
@@ -52,6 +64,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
 text = "start"
 
 [node name="settings" type="Button" parent="menu" unique_id=1035207077]
+visible = false
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_colors/font_pressed_color = Color(0.745043, 0.15923262, 0.16093358, 1)
@@ -79,12 +92,22 @@ text = "exit"
 
 [node name="title" type="Label" parent="." unique_id=1078507567]
 layout_mode = 0
-offset_left = 109.0
-offset_top = 139.0
-offset_right = 397.0
-offset_bottom = 267.0
+offset_left = 149.0
+offset_top = 132.0
+offset_right = 437.0
+offset_bottom = 260.0
 text = "identity"
 label_settings = SubResource("LabelSettings_2yfux")
+
+[node name="shader" type="ColorRect" parent="." unique_id=258022288]
+material = SubResource("ShaderMaterial_g66e4")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [connection signal="pressed" from="menu/start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="menu/settings" to="." method="_on_settings_pressed"]

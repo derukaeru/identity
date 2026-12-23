@@ -154,6 +154,8 @@ func _input(event: InputEvent) -> void:
 		object_pivot.rotate_x(event.relative.y * rotation_speed)
 		
 func open_inspection(item: Item = null) -> void:
+	EventManager.stop_player_movement.emit()
+	
 	inspection_ui.show()
 	Util.mouse_visible()
 	
@@ -174,6 +176,7 @@ func open_inspection(item: Item = null) -> void:
 func _on_exit_pressed() -> void:
 	inspection_ui.hide()
 	Util.mouse_captured()
+	EventManager.continue_player_movement.emit()
 
 func set_questions() -> void:
 	var qboxes: Array[Node] = questions_container.get_children()

@@ -391,6 +391,7 @@ theme_override_styles/focus = SubResource("StyleBoxEmpty_atyx7")
 text = "exit"
 
 [node name="time" type="Label" parent="." unique_id=1575698591]
+visible = false
 offset_left = 31.0
 offset_top = 27.0
 offset_right = 313.0

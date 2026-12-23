@@ -20,6 +20,11 @@ var visitor_data_list: Array[VisitorData] = [
 	preload("res://src/scripts/data/visitors/visitor7.tres"),
 ]
 
+var total_approved_visitors: Array = []
+var total_denied_visitors: Array = []
+var day_approved_visitors: Array = []
+var day_denied_visitors: Array = []
+
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	
@@ -35,3 +40,9 @@ func visitor_left() -> void:
 	
 func visitor_entered() -> void:
 	has_visitor = false
+
+func day_start() -> void:
+	pass
+
+func day_end() -> void:
+	pass
