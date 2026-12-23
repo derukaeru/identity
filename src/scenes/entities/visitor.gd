@@ -11,7 +11,6 @@ enum STATES {
 @export var personality: VisitorData.Personalities = VisitorData.Personalities.NEUTRAL
 
 @export var data: VisitorData = VisitorData.new()
-@export var answers: Array[String] = []
 
 var gave_id: bool = false
 var accepted: bool = false

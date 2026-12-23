@@ -51,10 +51,10 @@ enum Blood_Types {
 @export_category("Infection Data")
 @export var infected: bool = false
 @export var dialogue: Array[String] = ["Hello."]
-@export var answers: Array[Array] = [["..."], ["..."], ["..."]]
+@export var answers: Array[Array] = [[""], [""], [""]]
 @export var symptoms: Array[SymptomData]
 
 @export_category("Date of Birth")
-@export_range(1985, 2000) var year: int = 1985
+@export_range(1985, 2020) var year: int = 1985
 @export_range(1, 12) var month: int = 5
 @export_range(1, 31) var day: int = 31

@@ -9,9 +9,12 @@
 script = ExtResource("1_1xsjv")
 first_name = "Darius"
 last_name = "Morgan"
-place_of_origin = 2
+place_of_origin = 6
 occupation = "Carpenter"
 dialogue = Array[String](["P-please let me in. T-this is my ID.", "I'm just looking for shelter."])
-answers = Array[Array]([["Termina. Place got overran and I went here to find shelter."], ["I was a Carpenter."], ["I'm just looking for shelter.", "I have no family, I just need a place to stay."]])
+answers = Array[Array]([["Eastmoor. Place got overran and I went here to find shelter."], ["I was a Carpenter."], ["I'm just looking for shelter.", "I have no family, please."]])
 symptoms = Array[ExtResource("2_ljwic")]([ExtResource("3_uxx2v"), ExtResource("4_2mhfe")])
+year = 1992
+month = 4
+day = 17
 metadata/_custom_type_script = "uid://crgeu2p3bitis"
