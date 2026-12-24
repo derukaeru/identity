@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://c746g0xye77xq"
-path="res://.godot/imported/Character_07.fbx-c0563ff3147411ba90b6c0eee1a3653c.scn"
+uid="uid://ds6bxqgvo0w3o"
+path="res://.godot/imported/walking_woman.fbx-dc584ccb72e7c86d591cf144d396f8a6.scn"
 
 [deps]
 
-source_file="res://src/assets/models/characters/Character_07.fbx"
-dest_files=["res://.godot/imported/Character_07.fbx-c0563ff3147411ba90b6c0eee1a3653c.scn"]
+source_file="res://src/assets/models/animations/walking_woman.fbx"
+dest_files=["res://.godot/imported/walking_woman.fbx-dc584ccb72e7c86d591cf144d396f8a6.scn"]
 
 [params]
 

@@ -1,5 +1,8 @@
 class_name Visitor extends PathFollow3D
 
+@onready var skeleton: Skeleton3D = $Skeleton3D
+@onready var animation: AnimationPlayer = $AnimationPlayer
+
 enum STATES {
 	IDLE,
 	ENTERING,
@@ -29,6 +32,7 @@ func _process(delta: float) -> void:
 	match state:
 		STATES.IDLE:
 			state = STATES.ENTERING
+			animation.play("walking_man")
 			EventManager.move_visitor.emit(self)
 		STATES.LEAVING:
 			progress += speed * delta
@@ -55,12 +59,14 @@ func approved() -> void:
 	state = STATES.LEAVING
 	accepted = true
 	EventManager.move_visitor.emit(self)
+	animation.play("walking_man")
 
 func denied() -> void:
 	if state != STATES.WAITING: return
 	state = STATES.LEAVING
 	accepted = false
 	EventManager.move_visitor.emit(self)
+	animation.play("walking_man")
 
 func _on_interactable_component_interacted() -> void:
 	EventManager.dialogue.emit(data.dialogue)
@@ -72,6 +78,7 @@ func has_arrived() -> bool:
 func give_id() -> void:
 	if gave_id: return
 	gave_id = true
+	animation.play("idle_man")
 	
 	var id: Item = load(Registry.UID["id"]).instantiate()
 	id.data = data

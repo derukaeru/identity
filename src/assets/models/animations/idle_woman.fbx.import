@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://byunupb48x5va"
-path="res://.godot/imported/Character_03.fbx-42352ba7d51ec5cbbc8dc595217b6748.scn"
+uid="uid://xpsloty7e5ai"
+path="res://.godot/imported/idle_woman.fbx-9fb33369c5f427c38e9eb56c624aee56.scn"
 
 [deps]
 
-source_file="res://src/assets/models/characters/Character_03.fbx"
-dest_files=["res://.godot/imported/Character_03.fbx-42352ba7d51ec5cbbc8dc595217b6748.scn"]
+source_file="res://src/assets/models/animations/idle_woman.fbx"
+dest_files=["res://.godot/imported/idle_woman.fbx-9fb33369c5f427c38e9eb56c624aee56.scn"]
 
 [params]
 

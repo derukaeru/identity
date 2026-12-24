@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cllgso0wdu8wt"
-path="res://.godot/imported/Character_02.fbx-9dba210db0992867ef2540113c558323.scn"
+uid="uid://jprcn3lk8qk7"
+path="res://.godot/imported/walking_man.fbx-fc2d4fd854f3da135cda278a9a3fae1f.scn"
 
 [deps]
 
-source_file="res://src/assets/models/characters/Character_02.fbx"
-dest_files=["res://.godot/imported/Character_02.fbx-9dba210db0992867ef2540113c558323.scn"]
+source_file="res://src/assets/models/animations/walking_man.fbx"
+dest_files=["res://.godot/imported/walking_man.fbx-fc2d4fd854f3da135cda278a9a3fae1f.scn"]
 
 [params]
 

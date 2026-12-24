@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dwhb4xpc3dd4a"
-path="res://.godot/imported/Character_06.fbx-44d9f151978c71aa5b2da64103badbdb.scn"
+uid="uid://cjmg8r1ucgimy"
+path="res://.godot/imported/idle_man.fbx-4cb9a251a2323321ea426038e105a12f.scn"
 
 [deps]
 
-source_file="res://src/assets/models/characters/Character_06.fbx"
-dest_files=["res://.godot/imported/Character_06.fbx-44d9f151978c71aa5b2da64103badbdb.scn"]
+source_file="res://src/assets/models/animations/idle_man.fbx"
+dest_files=["res://.godot/imported/idle_man.fbx-4cb9a251a2323321ea426038e105a12f.scn"]
 
 [params]
 
