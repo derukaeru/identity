@@ -15,7 +15,7 @@ extends Node3D
 @onready var inspection_marker: Marker3D = $objects/inspection_location
 var can_end_day: bool = false
 
-var daily_visitors_limit: int = 7
+var daily_visitors_limit: int = 2
 
 func _ready() -> void:
 	EventManager.move_visitor.connect(move_visitor)
@@ -62,7 +62,7 @@ func spawn_visitor() -> void:
 		random_data = VisitorData.new()
 	else:
 		random_data = GameManager.visitor_data_list.pop_at(0)
-	
+	print(daily_visitors_limit)
 	visitor.data = random_data
 	idle_path.add_child(visitor)
 
@@ -70,11 +70,11 @@ func add_item(item: Item) -> void:
 	items.add_child(item)
 
 func _on_deny_interacted() -> void:
-	EventManager.deny_visitor.emit()
+	EventManager.deny_visitor.emit(false)
 	deny_button_animation.play("click")
 
 func _on_approve_interacted() -> void:
-	EventManager.approve_visitor.emit()
+	EventManager.approve_visitor.emit(true)
 	approve_button_animation.play("click")
 	
 func _on_lever_interacted() -> void:

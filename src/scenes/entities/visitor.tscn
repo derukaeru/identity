@@ -1214,7 +1214,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4738758, 0)
 shape = SubResource("CapsuleShape3D_la05k")
 
 [node name="Skeleton3D" type="Skeleton3D" parent="." unique_id=1520752312]
-transform = Transform3D(1.645, 0, 0, 0, 1.645, 0, 0, 0, 1.645, 0, 0, 0)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
 bones/0/name = "mixamorig_Hips"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0018725522, 0.99186, -0.045230985)

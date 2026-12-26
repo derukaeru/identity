@@ -448,7 +448,7 @@ libraries/ = SubResource("AnimationLibrary_lmu62")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.509021, 2.2688494, -5.9444294)
 
 [node name="inspection_location" type="Marker3D" parent="objects" unique_id=301145959]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9753513, 2.2591372, -5.2549815)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9753513, 2.2591372, -5.591261)
 
 [node name="door" type="Area3D" parent="objects" unique_id=709191815]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.4937731)
@@ -505,6 +505,9 @@ spot_angle = 55.25
 [node name="CollisionShape3D" type="CollisionShape3D" parent="objects/desklamp" unique_id=67921220]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005966425, 0.15899658, 0.04745531)
 shape = SubResource("BoxShape3D_cx2a6")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="objects" unique_id=1930162947]
+transform = Transform3D(1, 0, 0, 0, 0.5817161, 0.81339186, 0, -0.81339186, 0.5817161, 2.1801546, 3.7881436, -6.8314323)
 
 [node name="items" type="Node3D" parent="." unique_id=1048745679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2909526, -5.524642)

@@ -2,6 +2,22 @@
 
 [ext_resource type="Script" uid="uid://cmw0sg2dd1o71" path="res://src/scenes/menu/title_screen.gd" id="1_4v2w5"]
 [ext_resource type="Shader" uid="uid://d0rjqt1goxskn" path="res://src/assets/shaders/fear.gdshader" id="2_4v2w5"]
+[ext_resource type="PackedScene" uid="uid://b12gw2hen6oqb" path="res://src/scenes/maps/inspection_booth.tscn" id="2_g66e4"]
+[ext_resource type="AudioStream" uid="uid://c80ql1ov7djyr" path="res://src/assets/sounds/music/music1.mp3" id="2_wf6w8"]
+[ext_resource type="AudioStream" uid="uid://p3qxor2rksb6" path="res://src/assets/sounds/sfx/click_menu.wav" id="5_n2vqt"]
+[ext_resource type="AudioStream" uid="uid://cvsf60tolo42w" path="res://src/assets/sounds/sfx/click.wav" id="6_7e5sh"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_wf6w8"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_7ha7p"]
+sky_material = SubResource("ProceduralSkyMaterial_wf6w8")
+
+[sub_resource type="Environment" id="Environment_n2vqt"]
+background_mode = 1
+background_color = Color(0.096204735, 0.09620475, 0.09620472, 1)
+sky = SubResource("Sky_7ha7p")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fbi7p"]
 
@@ -28,6 +44,10 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_4v2w5")
 
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1888748669]
+stream = ExtResource("2_wf6w8")
+autoplay = true
+
 [node name="background" type="ColorRect" parent="." unique_id=618075438]
 layout_mode = 1
 anchors_preset = 15
@@ -39,19 +59,32 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="menu" type="VBoxContainer" parent="." unique_id=2140312266]
-layout_mode = 1
-anchors_preset = 2
-anchor_top = 1.0
-anchor_bottom = 1.0
-offset_left = 96.0
-offset_top = -354.0
-offset_right = 466.0
-offset_bottom = -73.0
-grow_vertical = 0
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=50268547]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[node name="start" type="Button" parent="menu" unique_id=464729228]
-layout_mode = 2
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=1242096671]
+handle_input_locally = false
+size = Vector2i(1248, 808)
+render_target_update_mode = 4
+
+[node name="inspection_booth" parent="SubViewportContainer/SubViewport" unique_id=307662637 instance=ExtResource("2_g66e4")]
+
+[node name="Camera3D" type="Camera3D" parent="SubViewportContainer/SubViewport" unique_id=1266899517]
+transform = Transform3D(0.7406578, 0, -0.67188245, 0, 1, 0, 0.67188245, 0, 0.7406578, -0.12779737, 1.9431648, -1.6141922)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="SubViewportContainer/SubViewport" unique_id=186876545]
+environment = SubResource("Environment_n2vqt")
+
+[node name="start" type="Button" parent="." unique_id=464729228]
+layout_mode = 0
+offset_left = 120.95551
+offset_top = 313.01892
+offset_right = 281.68597
+offset_bottom = 366.589
+rotation = 0.02617994
+scale = Vector2(0.925, 1)
 size_flags_vertical = 3
 theme_override_colors/font_pressed_color = Color(0.745043, 0.15923262, 0.16093358, 1)
 theme_override_colors/font_hover_color = Color(0.97, 0.45396, 0.4268, 1)
@@ -62,23 +95,16 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
 text = "start"
+alignment = 2
 
-[node name="settings" type="Button" parent="menu" unique_id=1035207077]
-visible = false
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_colors/font_pressed_color = Color(0.745043, 0.15923262, 0.16093358, 1)
-theme_override_colors/font_hover_color = Color(0.97, 0.45396, 0.4268, 1)
-theme_override_font_sizes/font_size = 32
-theme_override_styles/normal = SubResource("StyleBoxEmpty_fbi7p")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_fbi7p")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
-theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
-text = "settings"
-
-[node name="exit" type="Button" parent="menu" unique_id=1809457335]
-layout_mode = 2
+[node name="exit" type="Button" parent="." unique_id=1809457335]
+layout_mode = 0
+offset_left = 121.05698
+offset_top = 376.16034
+offset_right = 267.77908
+offset_bottom = 425.62634
+rotation = -0.008726646
+scale = Vector2(0.945, 1)
 size_flags_vertical = 3
 theme_override_colors/font_pressed_color = Color(0.745043, 0.15923262, 0.16093358, 1)
 theme_override_colors/font_hover_color = Color(0.97, 0.45396, 0.4268, 1)
@@ -89,14 +115,37 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
 text = "exit"
+alignment = 2
+
+[node name="settings" type="Button" parent="." unique_id=1035207077]
+layout_mode = 0
+offset_left = 652.2987
+offset_top = 349.93277
+offset_right = 797.70264
+offset_bottom = 392.93277
+rotation = 0.05235988
+scale = Vector2(0.715, 1)
+size_flags_vertical = 3
+theme_override_colors/font_pressed_color = Color(0.745043, 0.15923262, 0.16093358, 1)
+theme_override_colors/font_hover_color = Color(0.97, 0.45396, 0.4268, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
+text = "settings"
+alignment = 2
 
 [node name="title" type="Label" parent="." unique_id=1078507567]
 layout_mode = 0
-offset_left = 149.0
-offset_top = 132.0
-offset_right = 437.0
-offset_bottom = 260.0
-text = "identity"
+offset_left = 262.0
+offset_top = 107.00001
+offset_right = 801.0
+offset_bottom = 235.0
+rotation = 0.17453292
+scale = Vector2(0.76, 1)
+text = "title goes here"
 label_settings = SubResource("LabelSettings_2yfux")
 
 [node name="shader" type="ColorRect" parent="." unique_id=258022288]
@@ -109,6 +158,15 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[connection signal="pressed" from="menu/start" to="." method="_on_start_pressed"]
-[connection signal="pressed" from="menu/settings" to="." method="_on_settings_pressed"]
-[connection signal="pressed" from="menu/exit" to="." method="_on_exit_pressed"]
+[node name="menu_sfx" type="AudioStreamPlayer" parent="." unique_id=707677414]
+stream = ExtResource("5_n2vqt")
+
+[node name="menu_hover" type="AudioStreamPlayer" parent="." unique_id=575873145]
+stream = ExtResource("6_7e5sh")
+
+[connection signal="mouse_entered" from="start" to="." method="button_hover"]
+[connection signal="pressed" from="start" to="." method="_on_start_pressed"]
+[connection signal="mouse_entered" from="exit" to="." method="button_hover"]
+[connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]
+[connection signal="mouse_entered" from="settings" to="." method="button_hover"]
+[connection signal="pressed" from="settings" to="." method="_on_settings_pressed"]

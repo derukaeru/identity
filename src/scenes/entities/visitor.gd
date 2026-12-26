@@ -7,7 +7,7 @@ enum STATES {
 	IDLE,
 	ENTERING,
 	WAITING,
-	LEAVING
+	LEAVING 
 }
 
 @export var state: STATES = STATES.IDLE
@@ -24,8 +24,8 @@ var searches: int = 3
 @export var speed: float = 2.0
 
 func _ready() -> void:
-	EventManager.approve_visitor.connect(approved)
-	EventManager.deny_visitor.connect(denied)
+	EventManager.approve_visitor.connect(processed)
+	EventManager.deny_visitor.connect(processed)
 	EventManager.ask_question.connect(asked_question)
 
 func _process(delta: float) -> void:
@@ -38,7 +38,7 @@ func _process(delta: float) -> void:
 			progress += speed * delta
 			
 			if has_arrived():
-				if approved:
+				if accepted:
 					EventManager.visitor_entered.emit()
 				else:
 					EventManager.visitor_left.emit()
@@ -51,22 +51,19 @@ func _process(delta: float) -> void:
 				state = STATES.WAITING
 				EventManager.visitor_waiting.emit()
 				EventManager.move_visitor.emit(self)
+				turn_left()
 		STATES.WAITING:
 			give_id()
 
-func approved() -> void:
+func processed(_accepted: bool) -> void:
 	if state != STATES.WAITING: return
 	state = STATES.LEAVING
-	accepted = true
+	accepted = _accepted
 	EventManager.move_visitor.emit(self)
 	animation.play("walking_man")
-
-func denied() -> void:
-	if state != STATES.WAITING: return
-	state = STATES.LEAVING
-	accepted = false
-	EventManager.move_visitor.emit(self)
-	animation.play("walking_man")
+	
+	for c in items:
+		c.queue_free()
 
 func _on_interactable_component_interacted() -> void:
 	EventManager.dialogue.emit(data.dialogue)
@@ -99,7 +96,9 @@ func asked_question(index: int) -> void:
 		EventManager.dialogue.emit(ans)
 
 func leave() -> void:
-	for c in items:
-		c.queue_free()
-	
 	queue_free()
+
+# WARNING: At the crossroads, don't run this function
+func turn_left() -> void:
+	var tween = create_tween()
+	tween.tween_property(self, "rotation:y", rotation.y + deg_to_rad(90), 0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
