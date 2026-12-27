@@ -110,6 +110,7 @@ func turn_left() -> void:
 
 func inspect_part(part: SymptomData.BodyParts) -> void:
 	for symptom: SymptomData in data.symptoms:
-		if symptom.body_type == part:
+		if symptom.body_part == part:
 			EventManager.part_info.emit(symptom.description)
 			return
+	EventManager.part_info.emit("Nothing unusual.")

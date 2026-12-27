@@ -207,9 +207,11 @@ func dialogue_panel_clicked(event: InputEvent) -> void:
 
 func open_visitor_inspection() -> void:
 	visitor_inspection.show()
+	visitor_inspection.grab_click_focus()
 
 func hide_visitor_inspection() -> void:  
 	visitor_inspection.hide()
+	description_panel.hide()
 	EventManager.inspect_visitor.emit()
 
 func to_end_day() -> void:
@@ -228,23 +230,22 @@ func set_parts() -> void:
 	pass
 
 func inspect_part(part_index: int) -> void:
-	for child in parts_container.get_children():
-		child.queue_free()
-	
+	var part: SymptomData.BodyParts
 	match part_index:
 		0:
-			pass
-		1: 
-			pass
-		2: 
-			pass
+			part = SymptomData.BodyParts.eyes
+		1:
+			part = SymptomData.BodyParts.mouth
+		2:
+			part = SymptomData.BodyParts.neck
 		3:
-			pass
-		4: 
-			pass
-		5: 
-			pass
-	parts_container.show()
+			part = SymptomData.BodyParts.arm
+		4:
+			part = SymptomData.BodyParts.chest
+		5:
+			part = SymptomData.BodyParts.stomach
+	
+	EventManager.inspect_part.emit(part)
 
 func _on_parts_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
@@ -253,3 +254,10 @@ func _on_parts_gui_input(event: InputEvent) -> void:
 
 func get_description(desc: String) -> void:
 	description_label.text = desc
+	description_panel.show()
+
+func _on_description_panel_gui_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton:
+		if event.is_pressed() and event.button_index == MOUSE_BUTTON_LEFT:
+			description_panel.hide()
+			description_label.text = ""

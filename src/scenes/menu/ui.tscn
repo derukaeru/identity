@@ -39,7 +39,7 @@ border_width_bottom = 2
 border_color = Color(0.86898494, 0.86898494, 0.8689847, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_e0xvt"]
-font_size = 24
+font_size = 32
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_atyx7"]
 
@@ -171,6 +171,7 @@ grow_vertical = 2
 mouse_filter = 2
 
 [node name="visitor_inspection" type="Control" parent="." unique_id=1740778007]
+visible = false
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -189,6 +190,7 @@ offset_top = 18.0
 offset_right = -20.0
 offset_bottom = 123.0
 grow_horizontal = 0
+theme_override_colors/font_hover_color = Color(0.73203945, 0.20747215, 0.21240187, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxEmpty_e0xvt")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_e0xvt")
@@ -333,18 +335,16 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="description_panel" type="Panel" parent="visitor_inspection" unique_id=707084805]
+visible = false
 layout_mode = 1
-anchors_preset = 8
+anchors_preset = 5
 anchor_left = 0.5
-anchor_top = 0.5
 anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -219.0
-offset_top = 210.0
-offset_right = 215.0
-offset_bottom = 345.0
+offset_left = -274.0
+offset_top = 74.0
+offset_right = 274.0
+offset_bottom = 247.0
 grow_horizontal = 2
-grow_vertical = 2
 
 [node name="description" type="Label" parent="visitor_inspection/description_panel" unique_id=511322518]
 custom_minimum_size = Vector2(256, 128)
@@ -354,12 +354,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -152.0
-offset_top = -64.0
-offset_right = 152.0
-offset_bottom = 64.0
+offset_left = -254.0
+offset_top = -74.5
+offset_right = 254.0
+offset_bottom = 74.5
 grow_horizontal = 2
 grow_vertical = 2
+text = "Nothing unusual."
 label_settings = SubResource("LabelSettings_e0xvt")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -489,4 +490,5 @@ mouse_filter = 2
 [connection signal="pressed" from="visitor_inspection/chest" to="." method="inspect_part" binds= [4]]
 [connection signal="pressed" from="visitor_inspection/stomach" to="." method="inspect_part" binds= [5]]
 [connection signal="gui_input" from="visitor_inspection/parts" to="." method="_on_parts_gui_input"]
+[connection signal="gui_input" from="visitor_inspection/description_panel" to="." method="_on_description_panel_gui_input"]
 [connection signal="pressed" from="inspection/exit" to="." method="_on_exit_pressed"]

@@ -57,6 +57,6 @@ enum Blood_Types {
 @export var symptoms: Array[SymptomData]
 
 @export_category("Date of Birth")
-@export_range(1985, 2020) var year: int = 1985
+@export_range(1970, 2020) var year: int = 1985
 @export_range(1, 12) var month: int = 5
 @export_range(1, 31) var day: int = 31

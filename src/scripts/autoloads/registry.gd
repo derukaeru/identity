@@ -26,4 +26,7 @@ var MODELS: Dictionary = {
 	"character_5": "uid://drrfnwbluprg4",
 	"character_6": "uid://8njlyrnenjo1",
 	"character_7": "uid://cco1q4t1vf8dq",
+	"character_8": "uid://drx0sua2g634j",
+	"character_9": "uid://djqsspniks5gu",
+	"character_10": "uid://dm0v6oau700cr",
 }
