@@ -29,8 +29,8 @@ signal open_dialogue
 
 signal inspect_visitor(marker: Marker3D)
 
-signal visitor_entered
-signal visitor_left
+signal visitor_entered(infected: bool)
+signal visitor_left(infected: bool)
 signal visitor_waiting
 signal spawn_visitor
 

@@ -59,16 +59,16 @@ horizontal_alignment = 0
 transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27599517, 0.011405379, 0.08255604)
 shaded = true
 modulate = Color(0, 0, 0, 1)
-text = "ISS: M"
+text = "ISS: Mudridge"
 font_size = 250
 outline_size = 2
 horizontal_alignment = 0
 
-[node name="date_of_birth" type="Label3D" parent="." unique_id=1812460446]
+[node name="occupation" type="Label3D" parent="." unique_id=1812460446]
 transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27599517, 0.011405379, 0.14803237)
 shaded = true
 modulate = Color(0, 0, 0, 1)
-text = "DoB: 12/2/1995"
+text = "Occ:"
 font_size = 250
 outline_size = 2
 horizontal_alignment = 0

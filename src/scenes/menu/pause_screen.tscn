@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://7jemke30bxqq"]
 
 [ext_resource type="Script" uid="uid://birr0kgvvxe76" path="res://src/scenes/menu/pause_screen.gd" id="1_s4fn5"]
+[ext_resource type="AudioStream" uid="uid://p3qxor2rksb6" path="res://src/assets/sounds/sfx/click_menu.wav" id="2_w6qdq"]
+[ext_resource type="AudioStream" uid="uid://cvsf60tolo42w" path="res://src/assets/sounds/sfx/click.wav" id="3_j37yw"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nmiht"]
 
@@ -91,6 +93,15 @@ offset_bottom = 264.0
 text = "Paused"
 label_settings = SubResource("LabelSettings_2yfux")
 
+[node name="menu_sfx" type="AudioStreamPlayer" parent="." unique_id=659558275]
+stream = ExtResource("2_w6qdq")
+
+[node name="menu_hover" type="AudioStreamPlayer" parent="." unique_id=808389776]
+stream = ExtResource("3_j37yw")
+
+[connection signal="mouse_entered" from="VBoxContainer/resume" to="." method="hover"]
 [connection signal="pressed" from="VBoxContainer/resume" to="." method="_on_resume_pressed"]
+[connection signal="mouse_entered" from="VBoxContainer/settings" to="." method="hover"]
 [connection signal="pressed" from="VBoxContainer/settings" to="." method="_on_settings_pressed"]
+[connection signal="mouse_entered" from="VBoxContainer/exit" to="." method="hover"]
 [connection signal="pressed" from="VBoxContainer/exit" to="." method="_on_exit_pressed"]

@@ -25,6 +25,9 @@ var total_denied_visitors: Array = []
 var day_approved_visitors: Array = []
 var day_denied_visitors: Array = []
 
+var correct_inspection: int = 0
+var wrong_inspection: int = 0
+
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	

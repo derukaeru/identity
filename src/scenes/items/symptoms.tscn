@@ -22,9 +22,33 @@ shape = SubResource("BoxShape3D_2yfux")
 mesh = SubResource("BoxMesh_2yfux")
 
 [node name="Label3D" type="Label3D" parent="." unique_id=869536410]
-transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0.024204642, -0.28054821)
+transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0.024204642, -0.32808214)
+shaded = true
+modulate = Color(0, 0, 0, 1)
+text = "Look out for these symptoms:
+"
+font_size = 80
+vertical_alignment = 0
+
+[node name="Label3D2" type="Label3D" parent="." unique_id=1083935723]
+transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0.024204642, -0.20721222)
 shaded = true
 modulate = Color(0, 0, 0, 1)
 outline_modulate = Color(0, 0, 0, 0)
-text = "testing"
+text = "Necrotic Skin
+Jaw Spasms
+Clouded Eye
+Skin Lesions"
 font_size = 80
+vertical_alignment = 0
+
+[node name="Label3D3" type="Label3D" parent="." unique_id=372180527]
+transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0.024204642, 0.13759913)
+shaded = true
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "(!) If you ever meet someone with these symptoms, reject them immediately"
+font_size = 80
+vertical_alignment = 0
+autowrap_mode = 2
+width = 1000.0

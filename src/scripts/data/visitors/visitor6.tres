@@ -4,9 +4,7 @@
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="2_myffh"]
 [ext_resource type="Resource" uid="uid://ciu3dbb2eqjuk" path="res://src/scripts/data/symptoms/clouded_eyes.tres" id="3_xibkr"]
 [ext_resource type="Resource" uid="uid://8illwgt32ujk" path="res://src/scripts/data/symptoms/jaw_spasms.tres" id="4_gh5h3"]
-[ext_resource type="Resource" uid="uid://cowa1ienlwmd3" path="res://src/scripts/data/symptoms/abnormal_blinking.tres" id="5_rx1cv"]
 [ext_resource type="Resource" uid="uid://dx0k4bx4k7o8t" path="res://src/scripts/data/symptoms/sweating.tres" id="6_omo8p"]
-[ext_resource type="Resource" uid="uid://dt83wbryw4k7a" path="res://src/scripts/data/symptoms/trembling.tres" id="7_qcf1b"]
 [ext_resource type="Resource" uid="uid://bh5l4ufkgrwp8" path="res://src/scripts/data/symptoms/coughing.tres" id="8_rnkpy"]
 
 [resource]
@@ -19,7 +17,7 @@ model_id = "character_10"
 infected = true
 dialogue = Array[String](["Is this the right place?", "They told me to come here. I think.", "Yes, this is where they said to go."])
 answers = Array[Array]([["Mudridge. I lived there for a while. Or worked there. I can't quite remember which."], ["I was a psychologist. People came to me when they couldn't sleep, when they were afraid. Funny how that works."], ["I need to find my brother Junko Bart. He was supposed to meet me here. He said he'd wait for me. He always waits."]])
-symptoms = Array[ExtResource("2_myffh")]([ExtResource("3_xibkr"), ExtResource("4_gh5h3"), ExtResource("5_rx1cv"), ExtResource("6_omo8p"), ExtResource("7_qcf1b"), ExtResource("8_rnkpy")])
+symptoms = Array[ExtResource("2_myffh")]([ExtResource("3_xibkr"), ExtResource("4_gh5h3"), ExtResource("6_omo8p"), ExtResource("8_rnkpy")])
 year = 1988
 month = 9
 day = 25

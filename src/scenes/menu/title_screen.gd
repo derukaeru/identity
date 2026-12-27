@@ -12,10 +12,9 @@ func _on_start_pressed() -> void:
 	camera_zoom()
 	hide_mbuttons()
 	SceneChanger.change_scene("main")
-
+	
 func _on_settings_pressed() -> void:
 	menu_sfx.play()
-	hide_mbuttons()
 
 func _on_exit_pressed() -> void:
 	menu_sfx.play()

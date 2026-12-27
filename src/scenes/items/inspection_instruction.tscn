@@ -11,7 +11,7 @@ size = Vector3(0.54, 0.048, 0.77)
 [node name="inspection_instruction" type="Area3D" unique_id=1746243642]
 script = ExtResource("1_qfht8")
 item_name = "inspection_instructions"
-inspect_scale = 3.0
+inspect_scale = 2.7
 inspect_rotation = Vector3(60, 0, 0)
 metadata/_custom_type_script = "uid://cb3wx8q3miqy4"
 
@@ -20,3 +20,22 @@ mesh = SubResource("BoxMesh_t4a08")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1408005860]
 shape = SubResource("BoxShape3D_2yfux")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1582192353]
+transform = Transform3D(0.075, 0, 0, 0, -3.2783543e-09, 0.075, 0, -0.075, -3.2783543e-09, 0, 0.025251597, -0.32257614)
+modulate = Color(0, 0, 0, 1)
+text = "Border Inspection 101:"
+font_size = 128
+
+[node name="Label3D2" type="Label3D" parent="." unique_id=182752085]
+transform = Transform3D(0.06, 0, 0, 0, -2.6226832e-09, 0.06, 0, -0.06, -2.6226832e-09, 0, 0.025251597, 0.06475118)
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "1. Inspect each visitor's ID and verify  information.
+2. Cross-check their statements against their ID.
+3. Pull the inspection lever to examine the entrant for infection.
+4. Identify any symptoms listed beside the lever.
+5. Reject visitors with false information or severe symptoms."
+font_size = 128
+autowrap_mode = 3
+width = 1600.0

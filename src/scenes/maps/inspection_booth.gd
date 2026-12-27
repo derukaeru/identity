@@ -28,6 +28,8 @@ func _ready() -> void:
 	EventManager.visitor_entered.connect(visitor_entered)
 	
 	can_end_day = false
+	GameManager.correct_inspection = 0
+	GameManager.wrong_inspection = 0
 
 func _process(_delta: float) -> void:
 	if GameManager.day_running:
@@ -83,15 +85,17 @@ func _on_approve_interacted() -> void:
 func _on_lever_interacted() -> void:
 	EventManager.inspect_visitor.emit(inspection_marker)
 
-func visitor_left() -> void:
+func visitor_left(infected: bool) -> void:
 	visitor_moved()
 	
-	# do something here when visitor is denied
+	if infected:
+		GameManager.correct_inspection += 1
 
-func visitor_entered() -> void:
+func visitor_entered(infected: bool) -> void:
 	visitor_moved()
 	
-	# do something here when visitor is approved
+	if infected:
+		GameManager.wrong_inspection += 1
 
 func visitor_moved() -> void:
 	if not GameManager.day_running: 
