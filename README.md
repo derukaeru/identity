@@ -1,6 +1,6 @@
 ### What is this game?
 
-You work at a quarantine checkpoint to check every person before entering the city. Inspect their IDs, question them, and look for signs of infection. Decide who gets in and who stays out. 
+You work at a quarantine checkpoint to check every person before entering the city. Inspect their IDs, question them, and look for signs of infection. 
 
 ### Screenshots
 
