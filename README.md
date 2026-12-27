@@ -31,6 +31,7 @@ ESC - Pause
 ### How to run
 
 You can play it on my [itch.io](https://derukaeru.itch.io/entry-pending)
+The windows export is recommended if the web is loading slowly (Which is the case for me)
 
 ### What I used to make this game
 
