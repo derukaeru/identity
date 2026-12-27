@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://crgeu2p3bitis" path="res://src/scripts/components/visitor_data.gd" id="2_k0da0"]
 [ext_resource type="Script" uid="uid://dne60fecxdfcj" path="res://src/scripts/components/interactable_component.gd" id="2_ylbyu"]
 [ext_resource type="Script" uid="uid://bvqtruv3wwnm0" path="res://src/scripts/components/symptom_data.gd" id="3_gh3w8"]
-[ext_resource type="PackedScene" uid="uid://cujq3fl8wwcqa" path="res://src/assets/models/characters/character_02.tscn" id="5_gh3w8"]
 
 [sub_resource type="Resource" id="Resource_1y3c6"]
 script = ExtResource("2_k0da0")
@@ -1502,8 +1501,6 @@ bones/40/enabled = true
 bones/40/position = Vector3(2.74782e-10, 0.07430247, -4.0873173e-11)
 bones/40/rotation = Quaternion(-1.6602925e-10, -3.6429193e-17, 1.3877787e-17, 1)
 bones/40/scale = Vector3(1, 1, 1)
-
-[node name="character_02" parent="Skeleton3D" unique_id=538231983 instance=ExtResource("5_gh3w8")]
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=386200127]
 libraries/ = SubResource("AnimationLibrary_k4ghs")

@@ -5,6 +5,12 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fbi7p"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_2yfux"]
+font_size = 80
+
+[sub_resource type="LabelSettings" id="LabelSettings_t4a08"]
+font_size = 32
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3gtv7"]
 shader = ExtResource("2_q6gm6")
 shader_parameter/aberration_strength = 0.4450000211375
@@ -35,6 +41,7 @@ grow_vertical = 2
 color = Color(0.021434637, 0.021434635, 0.021434633, 1)
 
 [node name="next_day" type="Button" parent="." unique_id=976473108]
+visible = false
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -54,6 +61,42 @@ theme_override_styles/hover = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_fbi7p")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_fbi7p")
 text = "next day"
+
+[node name="end_of_demo" type="Label" parent="." unique_id=940907826]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -238.0
+offset_top = -184.0
+offset_right = 238.0
+offset_bottom = -77.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "END OF DEMO"
+label_settings = SubResource("LabelSettings_2yfux")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="thanks" type="Label" parent="." unique_id=769989331]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -116.5
+offset_top = -21.5
+offset_right = 116.5
+offset_bottom = 21.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Thanks for playing"
+label_settings = SubResource("LabelSettings_t4a08")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="shader" type="ColorRect" parent="." unique_id=336473797]
 material = SubResource("ShaderMaterial_3gtv7")

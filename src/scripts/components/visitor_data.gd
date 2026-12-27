@@ -41,6 +41,8 @@ enum Blood_Types {
 @export var place_of_origin: Places_Of_Origin = Places_Of_Origin.Saint_Oran
 @export var occupation: String = ""
 
+@export var model_id: String = "character_1"
+
 @export_category("Items")
 @export var id: bool = true
 @export var medical_certificate: bool = false

@@ -1,6 +1,7 @@
 class_name Radio extends InteractableComponent
 
 @onready var player: AudioStreamPlayer3D = $AudioStreamPlayer3D
+@onready var toggle_player: AudioStreamPlayer3D = $toggle_sfx
 
 var storylines: Array = []
 var intermission: Array = []
@@ -13,5 +14,6 @@ func _ready() -> void:
 	player.play()
 
 func _on_interacted() -> void:
+	toggle_player.play()
 	player.stop()
 	player.stream = null

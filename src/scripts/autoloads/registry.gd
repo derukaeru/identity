@@ -17,3 +17,13 @@ var UID: Dictionary = {
 	
 	"radio_static": "uid://i2pmh63ouwrx",
 }
+
+var MODELS: Dictionary = {
+	"character_1": "uid://dmb7hpgro1ypm",
+	"character_2": "uid://cujq3fl8wwcqa",
+	"character_3": "uid://x35ws167eni3",
+	"character_4": "uid://dqoxx26trvxu",
+	"character_5": "uid://drrfnwbluprg4",
+	"character_6": "uid://8njlyrnenjo1",
+	"character_7": "uid://cco1q4t1vf8dq",
+}

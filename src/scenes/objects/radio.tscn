@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://gmexk6slj8vw" path="res://src/scenes/objects/radio.gd" id="1_wnrfo"]
 [ext_resource type="Texture2D" uid="uid://bimdnn3uo1ite" path="res://src/assets/models/desk_stuff/Electronics.jpg" id="2_e45ed"]
+[ext_resource type="AudioStream" uid="uid://cvsf60tolo42w" path="res://src/assets/sounds/sfx/click.wav" id="3_um8p2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1y3c6"]
 size = Vector3(0.7017822, 0.3782959, 0.3347473)
@@ -93,5 +94,8 @@ shape = SubResource("BoxShape3D_1y3c6")
 transform = Transform3D(2.3806831e-07, -8.7265437e-07, -24.480999, 3.5463182e-14, 19.964, -1.0700988e-06, 19.964, -2.5056874e-14, 2.919328e-07, 0, 0.19311327, 0)
 mesh = SubResource("ArrayMesh_um8p2")
 surface_material_override/0 = SubResource("StandardMaterial3D_tfbyc")
+
+[node name="toggle_sfx" type="AudioStreamPlayer3D" parent="." unique_id=49881900]
+stream = ExtResource("3_um8p2")
 
 [connection signal="interacted" from="." to="." method="_on_interacted"]

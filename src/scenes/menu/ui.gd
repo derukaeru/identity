@@ -20,6 +20,8 @@ extends CanvasLayer
 
 @onready var crosshair: ColorRect = $crosshair
 @onready var parts_container: Control = $visitor_inspection/parts
+@onready var description_panel: Panel = $visitor_inspection/description_panel
+@onready var description_label: Label = $visitor_inspection/description_panel/description
 
 @export var rotation_speed: float = 0.002
 var dragging: bool = false
@@ -54,6 +56,8 @@ func _ready() -> void:
 	EventManager.dialogue_finished.connect(_dialogue_finished)
 	EventManager.to_end_day.connect(to_end_day)
 	EventManager.start_day.connect(start_day)
+	
+	EventManager.part_info.connect(get_description)
 	
 	clear_dialogue()
 
@@ -142,6 +146,7 @@ func show_dialogue() -> void:
 func _dialogue_finished() -> void:
 	if current_dialog_index >= current_dialogue.size() - 1:
 		questions_container.show()
+		
 	continue_icon.show()
 
 func _input(event: InputEvent) -> void:
@@ -245,4 +250,6 @@ func _on_parts_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT and event.is_pressed():
 			parts_container.hide()
-			
+
+func get_description(desc: String) -> void:
+	description_label.text = desc

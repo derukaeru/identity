@@ -15,6 +15,7 @@ first_name = "Joe"
 last_name = "Bart"
 place_of_origin = 8
 occupation = "Psychologist"
+model_id = "character_6"
 infected = true
 dialogue = Array[String](["Is this the right place?", "They told me to come here. I think.", "Yes, this is where they said to go."])
 answers = Array[Array]([["Mudridge. I lived there for a while. Or worked there. I can't quite remember which."], ["I was a psychologist. People came to me when they couldn't sleep, when they were afraid. Funny how that works."], ["I need to find my brother Junko Bart. He was supposed to meet me here. He said he'd wait for me. He always waits."]])

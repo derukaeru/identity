@@ -39,3 +39,6 @@ signal start_day
 
 signal hidden_tooltip
 signal shown_tooltip
+
+signal inspect_part(part: SymptomData.BodyParts)
+signal part_info(description: String)

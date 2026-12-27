@@ -27,6 +27,11 @@ func _ready() -> void:
 	EventManager.approve_visitor.connect(processed)
 	EventManager.deny_visitor.connect(processed)
 	EventManager.ask_question.connect(asked_question)
+	
+	EventManager.inspect_part.connect(inspect_part)
+	
+	var model: MeshInstance3D = load(Registry.MODELS[data.model_id]).instantiate()
+	skeleton.add_child(model)
 
 func _process(delta: float) -> void:
 	match state:
@@ -102,3 +107,9 @@ func leave() -> void:
 func turn_left() -> void:
 	var tween = create_tween()
 	tween.tween_property(self, "rotation:y", rotation.y + deg_to_rad(90), 0.5).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+
+func inspect_part(part: SymptomData.BodyParts) -> void:
+	for symptom: SymptomData in data.symptoms:
+		if symptom.body_type == part:
+			EventManager.part_info.emit(symptom.description)
+			return
