@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c17j3ukm1f6rj"]
 
 [ext_resource type="Script" uid="uid://dcont4boqm6h8" path="res://src/scenes/objects/lever.gd" id="1_y7msc"]
+[ext_resource type="AudioStream" uid="uid://cvsf60tolo42w" path="res://src/assets/sounds/sfx/click.wav" id="2_5x7he"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_87sxx"]
 size = Vector3(0.4, 0.7, 0.32832032)
@@ -84,3 +85,6 @@ mesh = SubResource("CylinderMesh_la05k")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="bar_pivot" unique_id=1322013811]
 libraries/ = SubResource("AnimationLibrary_43dxq")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=60701672]
+stream = ExtResource("2_5x7he")

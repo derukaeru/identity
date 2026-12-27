@@ -5,7 +5,7 @@
 [resource]
 script = ExtResource("1_c16ua")
 symptom_name = "Sweating"
-description = "Excessive perspiration is visible around the subject's forehead and neck despite the cool environment."
+description = "Excessive perspiration is visible around the subject's arms despite the cool environment."
 type = 1
 body_part = 3
 metadata/_custom_type_script = "uid://bvqtruv3wwnm0"

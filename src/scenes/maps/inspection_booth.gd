@@ -12,6 +12,9 @@ extends Node3D
 @onready var deny_button_animation: AnimationPlayer = $objects/deny/DenyButtonAnimation
 @onready var approve_button_animation: AnimationPlayer = $objects/approve/ApproveButtonAnimation
 
+@onready var desk_light: SpotLight3D = $objects/desklamp/SpotLight3D
+@onready var desklight_sfx: AudioStreamPlayer3D = $objects/desklamp/AudioStreamPlayer3D
+
 @onready var inspection_marker: Marker3D = $objects/inspection_location
 var can_end_day: bool = false
 
@@ -114,4 +117,5 @@ func _on_radio_interacted() -> void:
 	spawn_visitor()
 
 func _on_desklamp_interacted() -> void:
-	$objects/desklamp/SpotLight3D.visible = !$objects/desklamp/SpotLight3D.visible
+	desk_light.visible = !desk_light.visible
+	desklight_sfx.play()

@@ -22,6 +22,7 @@ extends CanvasLayer
 @onready var parts_container: Control = $visitor_inspection/parts
 @onready var description_panel: Panel = $visitor_inspection/description_panel
 @onready var description_label: Label = $visitor_inspection/description_panel/description
+@onready var click_sfx: AudioStreamPlayer = $click
 
 @export var rotation_speed: float = 0.002
 var dragging: bool = false
@@ -174,7 +175,7 @@ func open_inspection(item: Item = null) -> void:
 	
 	object_pivot.add_child(dupe_item)
 	dupe_item.global_position = Vector3.ZERO
-	dupe_item.position = Vector3.ZERO
+	dupe_item.transform = Transform3D()
 	
 	object_pivot.scale = object_pivot.scale * item.inspect_scale
 
@@ -213,6 +214,7 @@ func hide_visitor_inspection() -> void:
 	visitor_inspection.hide()
 	description_panel.hide()
 	EventManager.inspect_visitor.emit()
+	click_sfx.play()
 
 func to_end_day() -> void:
 	day_end.show()

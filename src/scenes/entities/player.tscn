@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bp6njhornue3u" path="res://src/scenes/entities/player.gd" id="1_oidqf"]
 [ext_resource type="PackedScene" uid="uid://bbqyp71opgnoi" path="res://src/scenes/menu/ui.tscn" id="2_rds41"]
+[ext_resource type="AudioStream" uid="uid://p3qxor2rksb6" path="res://src/assets/sounds/sfx/click_menu.wav" id="3_pmhx6"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_2yfux"]
 height = 2.145
@@ -23,6 +24,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1359668, 0)
 [node name="RayCast3D" type="RayCast3D" parent="CameraAnchor/Camera3D" unique_id=1298060264]
 target_position = Vector3(0, 0, -3.4)
 collide_with_areas = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="CameraAnchor" unique_id=1002429459]
+stream = ExtResource("3_pmhx6")
+volume_db = -1.0
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=877058846]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0721099, 0)

@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://caltw102dw8tv"]
+
+[ext_resource type="Script" uid="uid://cb3wx8q3miqy4" path="res://src/scripts/components/item.gd" id="1_uponk"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2yfux"]
+size = Vector3(0.698, 0.04, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2yfux"]
+size = Vector3(0.698, 0.04, 0.8)
+
+[node name="symptoms" type="Area3D" unique_id=929372194]
+script = ExtResource("1_uponk")
+item_name = "symptoms"
+inspect_scale = 2.5
+inspect_rotation = Vector3(60, 0, 0)
+metadata/_custom_type_script = "uid://cb3wx8q3miqy4"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1116815761]
+shape = SubResource("BoxShape3D_2yfux")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1732149405]
+mesh = SubResource("BoxMesh_2yfux")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=869536410]
+transform = Transform3D(0.135, 0, 0, 0, -5.9010374e-09, 0.135, 0, -0.135, -5.9010374e-09, 0, 0.024204642, -0.28054821)
+shaded = true
+modulate = Color(0, 0, 0, 1)
+outline_modulate = Color(0, 0, 0, 0)
+text = "testing"
+font_size = 80

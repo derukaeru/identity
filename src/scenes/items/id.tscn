@@ -8,7 +8,11 @@ size = Vector3(0.5993457, 0.016326904, 0.40356445)
 [sub_resource type="BoxMesh" id="BoxMesh_2yfux"]
 size = Vector3(0.4, 0.02, 0.6)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8doii"]
+albedo_color = Color(0.51586175, 0.64356315, 0.545098, 1)
+
 [node name="id" type="Area3D" unique_id=1100074241]
+transform = Transform3D(0.55, 0, 0, 0, 0.55, 0, 0, 0, 0.55, 0, 0, 0)
 script = ExtResource("1_xbf5n")
 item_name = "id"
 inspect_scale = 2.5
@@ -22,9 +26,11 @@ shape = SubResource("BoxShape3D_2yfux")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=477121033]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
 mesh = SubResource("BoxMesh_2yfux")
+surface_material_override/0 = SubResource("StandardMaterial3D_8doii")
 
 [node name="first_name" type="Label3D" parent="." unique_id=1434049236]
-transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.09001141, 0.011405379, -0.08595747)
+transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27260444, 0.011405379, -0.10457674)
+shaded = true
 modulate = Color(0, 0, 0, 1)
 text = "John"
 font_size = 250
@@ -32,7 +38,8 @@ outline_size = 2
 horizontal_alignment = 0
 
 [node name="last_name" type="Label3D" parent="." unique_id=1466369152]
-transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.09086443, 0.011405379, -0.027728751)
+transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27345747, 0.011405379, -0.04634802)
+shaded = true
 modulate = Color(0, 0, 0, 1)
 text = "Doe"
 font_size = 250
@@ -40,7 +47,8 @@ outline_size = 2
 horizontal_alignment = 0
 
 [node name="sex" type="Label3D" parent="." unique_id=1704828398]
-transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.091260456, 0.011405379, 0.04018444)
+transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27385348, 0.011405379, 0.02156517)
+shaded = true
 modulate = Color(0, 0, 0, 1)
 text = "Sex: M"
 font_size = 250
@@ -48,7 +56,8 @@ outline_size = 2
 horizontal_alignment = 0
 
 [node name="place_of_origin" type="Label3D" parent="." unique_id=1864430508]
-transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.09340214, 0.011405379, 0.10117531)
+transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27599517, 0.011405379, 0.08255604)
+shaded = true
 modulate = Color(0, 0, 0, 1)
 text = "ISS: M"
 font_size = 250
@@ -56,9 +65,10 @@ outline_size = 2
 horizontal_alignment = 0
 
 [node name="date_of_birth" type="Label3D" parent="." unique_id=1812460446]
-transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.09340214, 0.011405379, 0.16665164)
+transform = Transform3D(0.05, -8.742278e-09, -3.8213703e-16, -2.1175824e-23, -2.1855695e-09, 0.05, -8.742278e-09, -0.05, -2.1855695e-09, -0.27599517, 0.011405379, 0.14803237)
+shaded = true
 modulate = Color(0, 0, 0, 1)
-text = "DoB: 12/2/95"
+text = "DoB: 12/2/1995"
 font_size = 250
 outline_size = 2
 horizontal_alignment = 0

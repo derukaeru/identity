@@ -19,6 +19,9 @@
 [ext_resource type="PackedScene" uid="uid://b5bn34vkgqvvr" path="res://src/assets/models/desk_stuff/mug.fbx" id="15_tlxyp"]
 [ext_resource type="PackedScene" uid="uid://y0muo2ls4njf" path="res://src/assets/models/desk_stuff/square_desklamp.glb" id="16_qv6sf"]
 [ext_resource type="AudioStream" uid="uid://bg4pjfqet61od" path="res://src/assets/sounds/music/fluorescent_light.mp3" id="19_0gei1"]
+[ext_resource type="PackedScene" uid="uid://bvwbxt443qcf6" path="res://src/scenes/items/inspection_instruction.tscn" id="19_8doii"]
+[ext_resource type="AudioStream" uid="uid://cvsf60tolo42w" path="res://src/assets/sounds/sfx/click.wav" id="19_tag7a"]
+[ext_resource type="PackedScene" uid="uid://caltw102dw8tv" path="res://src/scenes/items/symptoms.tscn" id="20_gp40u"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_87sxx"]
 albedo_texture = ExtResource("6_5x8ml")
@@ -133,6 +136,14 @@ orientation = 2
 
 [sub_resource type="BoxMesh" id="BoxMesh_fyw40"]
 size = Vector3(0.3883667, 0.73791504, 0.14794922)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1i64p"]
+size = Vector3(48.981384, 17.67279, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0gei1"]
+albedo_texture = ExtResource("3_vwel7")
+uv1_scale = Vector3(13.34, 8, 1)
+texture_filter = 0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t4a08"]
 emission_enabled = true
@@ -461,6 +472,11 @@ mesh = SubResource("PlaneMesh_vqcny")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4866076, 2.1300116, -5.0258503)
 mesh = SubResource("BoxMesh_fyw40")
 
+[node name="MeshInstance3D9" type="MeshInstance3D" parent="walls" unique_id=1318175418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9576111, 8.336395, -11.647988)
+mesh = SubResource("BoxMesh_1i64p")
+surface_material_override/0 = SubResource("StandardMaterial3D_0gei1")
+
 [node name="light" type="MeshInstance3D" parent="." unique_id=687781895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.7983742, 4.9650903, -2.6087983)
 mesh = SubResource("BoxMesh_2yfux")
@@ -523,7 +539,7 @@ mesh = SubResource("CylinderMesh_ifoc3")
 libraries/ = SubResource("AnimationLibrary_lmu62")
 
 [node name="lever" parent="objects" unique_id=809812811 instance=ExtResource("8_1y3c6")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.509021, 2.2688494, -5.9444294)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1075125, 2.2688494, -5.9444294)
 
 [node name="inspection_location" type="Marker3D" parent="objects" unique_id=301145959]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9753513, 2.2591372, -5.591261)
@@ -573,7 +589,7 @@ transform = Transform3D(-6.9063994e-08, 0, -1.99, 0, 1.58, 0, 1.58, 0, -8.698566
 transform = Transform3D(1.3879356, 0, -0.8829834, 0, 1.645, 0, 0.8829834, 0, 1.3879356, 6.8746133, 1.2898012, -4.1787705)
 
 [node name="mug" parent="objects" unique_id=1574266967 instance=ExtResource("15_tlxyp")]
-transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -0.5689993, 1.2609217, -5.323101)
+transform = Transform3D(1.3963243, 0, -0.5479766, 0, 1.5, 0, 0.5479766, 0, 1.3963243, -1.0279145, 1.2609217, -5.323101)
 
 [node name="desklamp" type="Area3D" parent="objects" unique_id=1840329892]
 transform = Transform3D(1.4831719, 0, -1.3417158, 0, 2, 0, 1.3417158, 0, 1.4831719, 7.067322, 1.2827148, -5.4935007)
@@ -593,9 +609,19 @@ spot_angle = 55.25
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005966425, 0.15899658, 0.04745531)
 shape = SubResource("BoxShape3D_cx2a6")
 
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="objects/desklamp" unique_id=1518456324]
+stream = ExtResource("19_tag7a")
+
 [node name="SpotLight3D" type="SpotLight3D" parent="objects" unique_id=1930162947]
 transform = Transform3D(1, 0, 0, 0, 0.907044, 0.4210358, 0, -0.4210358, 0.907044, 2.095, 2.653, -6.831)
+spot_range = 18.11369
 spot_angle = 90.55
+
+[node name="inspection_instruction" parent="objects" unique_id=1746243642 instance=ExtResource("19_8doii")]
+transform = Transform3D(0.9179201, 0, 0.39676523, 0, 1, 0, -0.39676523, 0, 0.9179201, 0.028136551, 1.2874444, -5.3782835)
+
+[node name="symptoms" parent="objects" unique_id=929372194 instance=ExtResource("20_gp40u")]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 4.890622, 2.6514263, -5.9906764)
 
 [node name="items" type="Node3D" parent="." unique_id=1048745679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7861822, 1.2909526, -5.524642)

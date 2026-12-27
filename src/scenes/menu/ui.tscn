@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cg15twcwiopcn" path="res://src/assets/sprites/textures/continue.png" id="2_e0xvt"]
 [ext_resource type="PackedScene" uid="uid://7jemke30bxqq" path="res://src/scenes/menu/pause_screen.tscn" id="2_komq3"]
 [ext_resource type="Shader" uid="uid://d0rjqt1goxskn" path="res://src/assets/shaders/fear.gdshader" id="3_atyx7"]
+[ext_resource type="AudioStream" uid="uid://cvsf60tolo42w" path="res://src/assets/sounds/sfx/click.wav" id="5_1pr1v"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_2yfux"]
 font_size = 24
@@ -476,6 +477,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
+
+[node name="click" type="AudioStreamPlayer" parent="." unique_id=912892375]
+stream = ExtResource("5_1pr1v")
 
 [connection signal="gui_input" from="dialogue_container/dialogue_panel" to="." method="dialogue_panel_clicked"]
 [connection signal="pressed" from="dialogue_container/dialogue_panel/questions/option_1" to="." method="ask_question" binds= [0]]
