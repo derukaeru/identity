@@ -36,3 +36,7 @@ The windows export is recommended if the web is loading slowly (Which is the cas
 ### What I used to make this game
 
 - The god-given Godot Engine and coffee
+
+### AI Declaration
+
+- I used AI to debug some stuff I got stuck on, and some of the dialogue / description for the symptoms are revised with AI.
