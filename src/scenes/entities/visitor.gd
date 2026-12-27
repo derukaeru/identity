@@ -44,9 +44,9 @@ func _process(delta: float) -> void:
 			
 			if has_arrived():
 				if accepted:
-					EventManager.visitor_entered.emit()
+					EventManager.visitor_entered.emit(data.infected)
 				else:
-					EventManager.visitor_left.emit()
+					EventManager.visitor_left.emit(data.infected)
 				
 				leave()
 		STATES.ENTERING:
